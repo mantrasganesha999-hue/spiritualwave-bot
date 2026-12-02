@@ -1,0 +1,277 @@
+[
+ {
+  "id": "s01_om_gam",
+  "publicar": "2026-12-02T08:30:00Z",
+  "titulo": "ॐ गं गणपतये नमः | अर्थ सहित | Om Gam Ganapataye Namah",
+  "cabecera": "ॐ गं गणपतये नमः",
+  "sub": "गणेश जी का बीज मंत्र",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "Om Gam Ganapataye Namah",
+  "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 0,
+  "inicio": 30,
+  "video_largo": "05_om_gam",
+  "descripcion": "ॐ गं गणपतये नमः — गणेश जी का बीज मंत्र, अर्थ सहित।",
+  "tags": [
+   "om gam ganapataye namah",
+   "ganesh mantra",
+   "गणेश मंत्र"
+  ]
+ },
+ {
+  "id": "s02_vakratunda",
+  "publicar": "2026-12-03T08:30:00Z",
+  "titulo": "वक्रतुण्ड महाकाय श्लोक | अर्थ सहित | Vakratunda Mahakaya",
+  "cabecera": "वक्रतुण्ड महाकाय",
+  "sub": "हर नए काम से पहले",
+  "deva": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+  "translit": "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+  "sig": "हे प्रभु, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 1,
+  "inicio": 20,
+  "video_largo": "02_vakratunda",
+  "descripcion": "वक्रतुण्ड महाकाय — गणेश जी का सबसे प्रसिद्ध श्लोक, अर्थ सहित।",
+  "tags": [
+   "vakratunda mahakaya",
+   "ganesh shloka",
+   "गणेश श्लोक"
+  ]
+ },
+ {
+  "id": "s03_jai_ganesh",
+  "publicar": "2026-12-04T08:30:00Z",
+  "titulo": "जय गणेश देवा आरती | पहली पंक्ति का अर्थ | Jai Ganesh Deva",
+  "cabecera": "जय गणेश देवा",
+  "sub": "आरती · अर्थ सहित",
+  "deva": "जय गणेश जय गणेश जय गणेश देवा\nमाता जाकी पार्वती पिता महादेवा",
+  "translit": "Jai Ganesh Jai Ganesh Jai Ganesh Deva, Mata Jaki Parvati Pita Mahadeva",
+  "sig": "हे गणेश देव, आपकी जय हो; माता पार्वती, पिता महादेव",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 3,
+  "inicio": 15,
+  "video_largo": "03_jai_ganesh_deva",
+  "descripcion": "जय गणेश देवा आरती की पहली पंक्ति, अर्थ सहित।",
+  "tags": [
+   "jai ganesh deva aarti",
+   "ganesh aarti",
+   "गणेश आरती"
+  ]
+ },
+ {
+  "id": "s04_gayatri",
+  "publicar": "2026-12-05T08:30:00Z",
+  "titulo": "गणेश गायत्री मंत्र | हर शब्द का अर्थ | Ganesh Gayatri Mantra",
+  "cabecera": "गणेश गायत्री मंत्र",
+  "sub": "अच्छी बुद्धि की प्रार्थना",
+  "deva": "ॐ एकदन्ताय विद्महे\nवक्रतुण्डाय धीमहि\nतन्नो दन्ती प्रचोदयात्",
+  "translit": "Om Ekadantaya Vidmahe, Vakratundaya Dhimahi, Tanno Danti Prachodayat",
+  "sig": "एक दाँत वाले को जानें, मुड़ी सूँड वाले का ध्यान करें; वे बुद्धि को प्रेरित करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 5,
+  "inicio": 25,
+  "video_largo": "07_ganesh_gayatri",
+  "descripcion": "गणेश गायत्री मंत्र, हर शब्द के अर्थ के साथ।",
+  "tags": [
+   "ganesh gayatri mantra",
+   "गणेश गायत्री मंत्र"
+  ]
+ },
+ {
+  "id": "s05_om_gam_1h",
+  "publicar": "2026-12-06T08:30:00Z",
+  "titulo": "ॐ गं गणपतये नमः | 1 घंटे का शांत जाप | Om Gan Ganapataye 1 Hour",
+  "cabecera": "1 घंटा जाप",
+  "sub": "ॐ गं गणपतये नमः",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "Om Gam Ganapataye Namah",
+  "sig": "पूजा, ध्यान या पढ़ाई के समय चलाने के लिए",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 2,
+  "inicio": 40,
+  "video_largo": "10_om_gan_1hora",
+  "final": "1 घंटा जाप · SpiritualWave चैनल पर",
+  "descripcion": "ॐ गं गणपतये नमः — एक घंटे का शांत जाप, स्क्रीन पर अर्थ सहित।",
+  "tags": [
+   "om gan ganapataye namah 1 hour",
+   "ganesh mantra jaap"
+  ]
+ },
+ {
+  "id": "s06_sukhkarta",
+  "publicar": "2026-12-07T08:30:00Z",
+  "titulo": "सुखकर्ता दुःखहर्ता आरती | हिंदी अर्थ | Sukhkarta Dukhharta",
+  "cabecera": "सुखकर्ता दुःखहर्ता",
+  "sub": "समर्थ रामदास की आरती",
+  "deva": "सुखकर्ता दुःखहर्ता वार्ता विघ्नाची\nनुरवी पुरवी प्रेम कृपा जयाची",
+  "translit": "Sukhkarta Dukhharta Varta Vighnachi, Nuravi Puravi Prem Krupa Jayachi",
+  "sig": "सुख देने वाले, दुःख हरने वाले, विघ्नों को दूर करने वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 7,
+  "inicio": 20,
+  "video_largo": "08_sukhkarta",
+  "descripcion": "सुखकर्ता दुःखहर्ता आरती की पहली पंक्ति, हिंदी अर्थ के साथ।",
+  "tags": [
+   "sukhkarta dukhharta",
+   "ganpati aarti",
+   "गणपति आरती"
+  ]
+ },
+ {
+  "id": "s07_shuklambaradharam",
+  "publicar": "2026-12-08T08:30:00Z",
+  "titulo": "शुक्लाम्बरधरं विष्णुं श्लोक | अर्थ सहित | Shuklambaradharam",
+  "cabecera": "शुक्लाम्बरधरं विष्णुं",
+  "sub": "हर शुभ काम से पहले",
+  "deva": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्\nप्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये",
+  "translit": "Shuklambaradharam Vishnum Shashivarnam Chaturbhujam, Prasannavadanam Dhyayet Sarvavighnopashantaye",
+  "sig": "प्रसन्न मुख वाले देव का, सब विघ्नों की शांति के लिए ध्यान करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 9,
+  "inicio": 20,
+  "video_largo": "09_shuklambaradharam",
+  "descripcion": "शुक्लाम्बरधरं विष्णुं श्लोक, अर्थ सहित।",
+  "tags": [
+   "shuklambaradharam",
+   "ganesha shloka"
+  ]
+ },
+ {
+  "id": "s08_janm",
+  "publicar": "2026-12-09T08:30:00Z",
+  "titulo": "गणेश जी को हाथी का सिर क्यों मिला? | शिव पुराण",
+  "cabecera": "सिर हाथी का क्यों?",
+  "sub": "शिव पुराण की कथा",
+  "deva": "माता पार्वती का पुत्र\nद्वार पर पहरा",
+  "translit": "Ganesh Ji Ki Janm Katha",
+  "sig": "शिव पुराण के अनुसार गणेश जी के जन्म की पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 11,
+  "inicio": 10,
+  "video_largo": "01_janm",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जी को हाथी का सिर क्यों मिला? शिव पुराण की कथा।",
+  "tags": [
+   "ganesh ji ki katha",
+   "ganesh janm katha"
+  ]
+ },
+ {
+  "id": "s09_vinayaka",
+  "publicar": "2026-12-11T08:30:00Z",
+  "titulo": "विनायक चतुर्थी 13 दिसंबर 2026 | तिथि और पूजा | Vinayaka Chaturthi",
+  "cabecera": "विनायक चतुर्थी",
+  "sub": "रविवार, 13 दिसंबर 2026",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "चतुर्थी: 12 दिसंबर 2:06 PM – 13 दिसंबर 4:47 PM (IST)",
+  "sig": "पूजा 13 दिसंबर, दोपहर के समय · अपने शहर का पंचांग देखें",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 4,
+  "inicio": 35,
+  "video_largo": "11_vinayaka_dic",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "विनायक चतुर्थी, रविवार 13 दिसंबर 2026: तिथि और पूजा का समय।",
+  "tags": [
+   "vinayaka chaturthi december 2026",
+   "विनायक चतुर्थी"
+  ]
+ },
+ {
+  "id": "s10_chandra",
+  "publicar": "2026-12-12T08:30:00Z",
+  "titulo": "गणेश चतुर्थी पर चाँद क्यों नहीं देखते? | कथा",
+  "cabecera": "चाँद क्यों नहीं देखते?",
+  "sub": "गणेश जी और चंद्रमा की कथा",
+  "deva": "चंद्रमा की हँसी\nऔर गणेश जी का श्राप",
+  "translit": "Ganesh Ji Aur Chandrama",
+  "sig": "पूरी कथा और स्यमंतक मणि की कहानी चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 2,
+  "inicio": 30,
+  "video_largo": "06_chandra_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश चतुर्थी पर चाँद क्यों नहीं देखते? गणेश जी और चंद्रमा की कथा।",
+  "tags": [
+   "ganesh chandrama katha",
+   "ganesha moon story"
+  ]
+ },
+ {
+  "id": "s11_om_gam_b",
+  "publicar": "2026-12-13T08:30:00Z",
+  "titulo": "विनायक चतुर्थी पर ॐ गं गणपतये नमः जाप",
+  "cabecera": "आज विनायक चतुर्थी",
+  "sub": "ॐ गं गणपतये नमः",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "Om Gam Ganapataye Namah",
+  "sig": "शांत मन से 11 बार जपें",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 5,
+  "inicio": 60,
+  "video_largo": "10_om_gan_1hora",
+  "final": "1 घंटा जाप · SpiritualWave चैनल पर",
+  "descripcion": "विनायक चतुर्थी पर ॐ गं गणपतये नमः का जाप।",
+  "tags": [
+   "vinayaka chaturthi mantra",
+   "om gam ganapataye namah"
+  ]
+ },
+ {
+  "id": "s12_vakratunda_b",
+  "publicar": "2026-12-14T08:30:00Z",
+  "titulo": "वक्रतुण्ड का अर्थ क्या है? | Vakratunda Meaning",
+  "cabecera": "वक्रतुण्ड का अर्थ",
+  "sub": "शब्द दर शब्द",
+  "deva": "वक्रतुण्ड · महाकाय\nसूर्यकोटि समप्रभ",
+  "translit": "Vakratunda · Mahakaya · Suryakoti Samaprabha",
+  "sig": "घुमावदार सूँड वाले · विशाल शरीर वाले · करोड़ों सूर्यों जैसे तेज वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 4,
+  "inicio": 40,
+  "video_largo": "02_vakratunda",
+  "descripcion": "वक्रतुण्ड महाकाय श्लोक के शब्दों का अर्थ।",
+  "tags": [
+   "vakratunda meaning",
+   "vakratunda mahakaya meaning"
+  ]
+ },
+ {
+  "id": "s13_gayatri_b",
+  "publicar": "2026-12-15T08:30:00Z",
+  "titulo": "एकदन्ताय विद्महे का अर्थ | Ganesh Gayatri Meaning",
+  "cabecera": "एकदन्ताय विद्महे",
+  "sub": "गायत्री मंत्र का अर्थ",
+  "deva": "एकदन्ताय विद्महे\nवक्रतुण्डाय धीमहि",
+  "translit": "Ekadantaya Vidmahe, Vakratundaya Dhimahi",
+  "sig": "हम एक दाँत वाले को जानें, मुड़ी हुई सूँड वाले का ध्यान करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 6,
+  "inicio": 30,
+  "video_largo": "07_ganesh_gayatri",
+  "descripcion": "गणेश गायत्री मंत्र की पहली दो पंक्तियों का अर्थ।",
+  "tags": [
+   "ekadantaya vidmahe meaning",
+   "ganesh gayatri mantra meaning"
+  ]
+ },
+ {
+  "id": "s14_sukhkarta_b",
+  "publicar": "2026-12-16T08:30:00Z",
+  "titulo": "जय देव जय देव जय मंगलमूर्ती | अर्थ सहित",
+  "cabecera": "जय मंगलमूर्ती",
+  "sub": "सुखकर्ता आरती का कोरस",
+  "deva": "जय देव जय देव जय मंगलमूर्ती\nदर्शनमात्रे मनकामना पुरती",
+  "translit": "Jai Dev Jai Dev Jai Mangalmurti, Darshanmatre Mankamana Purati",
+  "sig": "हे मंगलमूर्ति देव, आपकी जय हो (भक्तों की आस्था)",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 8,
+  "inicio": 25,
+  "video_largo": "08_sukhkarta",
+  "descripcion": "सुखकर्ता आरती का कोरस, हिंदी अर्थ के साथ।",
+  "tags": [
+   "jai dev jai dev",
+   "sukhkarta dukhharta"
+  ]
+ }
+]

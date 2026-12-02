@@ -156,6 +156,14 @@ def producir(carpeta):
     return True
 
 def main():
+    # 1 Short por ejecucion (cola en contenido/_shorts). Un fallo del Short no detiene el video largo.
+    if not SOLO:
+        try:
+            import shorts_v3
+            shorts_v3.uno(youtube(), avisar)
+        except Exception as e:
+            traceback.print_exc()
+            avisar(f"❌ <b>Short</b>: error: {str(e)[:300]}")
     cs = candidatos()
     if not cs:
         print("No hay videos pendientes."); return
