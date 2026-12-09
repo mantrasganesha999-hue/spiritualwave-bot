@@ -1,0 +1,82 @@
+{
+ "id": "14_modak_katha",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2026-12-20T13:30:00Z",
+ "titulo": "गणेश जी को मोदक क्यों प्रिय है? | 21 मोदक की कथा | Modak Ki Katha",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "मोदक क्यों",
+   "प्रिय है?"
+  ],
+  "gancho": "21 मोदक का रहस्य",
+  "insignia": "कथा",
+  "paleta": "rosa",
+  "imagen": "07"
+ },
+ "tags": [
+  "गणेश जी को मोदक क्यों पसंद है",
+  "modak katha",
+  "21 modak ganesh",
+  "ganesha modak story",
+  "ganesh ji ki katha",
+  "मोदक की कथा",
+  "ganesh katha in hindi",
+  "ganesha"
+ ],
+ "fuente": "यह कथा लोक परंपरा में प्रचलित है और अलग-अलग क्षेत्रों में अलग रूपों में सुनाई जाती है।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "सवाल",
+   "texto": "गणेश जी की हर पूजा में मोदक का भोग लगता है। गणेश चतुर्थी पर तो कई घरों में इक्कीस मोदक चढ़ाए जाते हैं। पर क्या आपने सोचा है, गणेश जी को मोदक ही क्यों इतना प्रिय है, और इक्कीस मोदक ही क्यों? इसके पीछे एक प्यारी सी कथा है, जो लोक परंपरा में सुनाई जाती है।",
+   "prompt_imagen": "A plate of 21 steamed modaks offered before a Ganesha idol, oil lamps and flowers, festive home altar. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "ऋषि अत्रि का आश्रम",
+   "texto": "एक बार भगवान शिव, माता पार्वती और बाल गणेश, ऋषि अत्रि और उनकी पत्नी माता अनसूया के आश्रम पहुँचे। माता अनसूया अपनी सेवा और भक्ति के लिए प्रसिद्ध थीं। उन्होंने बड़े आदर से अतिथियों का स्वागत किया, और भोजन की तैयारी शुरू की।",
+   "prompt_imagen": "Lord Shiva, Parvati and young Ganesha arriving at the forest hermitage of sage Atri and Anasuya, warm welcome. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "गणेश जी की भूख",
+   "texto": "माता अनसूया ने सोचा, पहले बालक को भोजन करा दूँ। उन्होंने गणेश जी को भोजन परोसना शुरू किया। गणेश जी खाते गए, और माता अनसूया परोसती गईं। एक के बाद एक पकवान, पर गणेश जी की भूख शांत ही नहीं हो रही थी। भगवान शिव भी भूखे बैठे इंतज़ार कर रहे थे।",
+   "prompt_imagen": "Mother Anasuya lovingly serving food to young Ganesha in the hermitage, many dishes, Shiva waiting patiently. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "एक मीठा मोदक",
+   "texto": "तब माता अनसूया अंदर गईं, और प्रेम से बना हुआ एक मीठा पकवान ले आईं, बाहर से नरम, और अंदर से गुड़ और नारियल की मिठास से भरा। यही था मोदक। उन्होंने कहा, बेटा, यह खाकर देखो। गणेश जी ने जैसे ही वह मोदक खाया, उन्होंने संतोष से एक डकार ली, और उनकी भूख पूरी तरह शांत हो गई।",
+   "prompt_imagen": "Mother Anasuya offering a single sweet modak to young Ganesha, who smiles with satisfaction, golden light. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "इक्कीस डकारें",
+   "texto": "कथा कहती है, कि उसी पल, बिना कुछ खाए ही, भगवान शिव ने भी एक के बाद एक इक्कीस बार संतोष की डकार ली। जैसे पुत्र के तृप्त होने से पिता भी तृप्त हो गए हों। माता पार्वती ने यह देखा, और बहुत प्रसन्न हुईं। उन्होंने पूछा, यह कौन सा पकवान है, जिसने पिता और पुत्र दोनों को तृप्त कर दिया?",
+   "prompt_imagen": "Lord Shiva smiling contentedly beside Parvati while young Ganesha happily holds a modak, joyful family scene. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "इक्कीस मोदक की परंपरा",
+   "texto": "माता अनसूया ने बताया, यह मोदक है। तब माता पार्वती ने कहा, कि आगे से भक्त गणेश जी को इक्कीस मोदक का भोग लगाएँ, ताकि गणेश जी के साथ पूरा परिवार तृप्त हो। कहते हैं, तभी से गणेश पूजा में इक्कीस मोदक चढ़ाने की परंपरा चली आ रही है।",
+   "prompt_imagen": "Devotees preparing and arranging 21 modaks on a brass plate for Ganesha puja, family together, festive mood. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "मोदक का अर्थ",
+   "texto": "मोदक शब्द में ही इसका अर्थ छिपा है। मोद का अर्थ है आनंद। बाहर से साधारण दिखने वाला मोदक, अंदर से मीठा होता है। परंपरा में इसे ज्ञान और आनंद का प्रतीक माना जाता है, जो मेहनत से भीतर खोजने पर मिलता है। इसीलिए गणेश जी के कई चित्रों में उनके हाथ में मोदक दिखाई देता है।",
+   "prompt_imagen": "Lord Ganesha holding a modak in his hand, serene expression, symbolic golden aura, lotus background. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "समापन",
+   "texto": "इस कथा की सीख यह है, कि प्रेम से दिया गया एक छोटा सा भोग भी, बड़े से बड़े भोज से ज़्यादा तृप्त करता है। अगली बार जब आप गणेश जी को मोदक चढ़ाएँ, तो यह कथा ज़रूर याद करें। जय श्री गणेश।",
+   "prompt_imagen": "Smiling Lord Ganesha blessing devotees, a plate of modaks before him, warm diya light, peaceful home. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  }
+ ],
+ "descripcion": "गणेश जी को मोदक क्यों इतना प्रिय है, और पूजा में इक्कीस मोदक ही क्यों चढ़ाए जाते हैं? ऋषि अत्रि और माता अनसूया के आश्रम की लोक कथा, और मोदक शब्द का अर्थ।\n\nध्यान दें: यह कथा लोक परंपरा में प्रचलित है और अलग-अलग क्षेत्रों में अलग रूपों में सुनाई जाती है।\n\n{CAPITULOS}\n\nWhy does Ganesha love modak, and why 21 modaks? A popular folk tale narrated in Hindi.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#GaneshKatha #Modak #Ganesha",
+ "publicar_texto": "domingo 20 dic 2026, 7:00 pm hora de India"
+}

@@ -1,0 +1,156 @@
+{
+ "id": "17_sakat_chauth",
+ "formato": "chaturthi",
+ "idioma": "hi",
+ "publicar": "2027-01-22T13:30:00Z",
+ "publicar_texto": "viernes 22 ene 2027, 7:00 pm hora de India",
+ "titulo": "सकट चौथ 25 जनवरी 2027 | चंद्रोदय समय, पूजा विधि | Sakat Chauth 2027",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "chaturthi",
+  "lineas": [
+   "सकट",
+   "चौथ"
+  ],
+  "gancho": "चंद्रोदय कब?",
+  "insignia": "व्रत",
+  "paleta": "noche",
+  "imagen": "03",
+  "fecha": "25 जनवरी"
+ },
+ "tags": [
+  "सकट चौथ 2027",
+  "sakat chauth 2027",
+  "sakat chauth moonrise time",
+  "lambodara sankashti 2027",
+  "तिलकुट चौथ",
+  "संकष्टी चतुर्थी जनवरी 2027",
+  "sankashti chaturthi january 2027",
+  "ganesha"
+ ],
+ "escenas": [
+  {
+   "n": 1,
+   "tipo": "tarjeta",
+   "capitulo": "तिथि और चंद्रोदय",
+   "segundos": 16,
+   "titulo_tarjeta": "सकट चौथ · लंबोदर संकष्टी",
+   "filas": [
+    [
+     "दिन",
+     "सोमवार, 25 जनवरी 2027"
+    ],
+    [
+     "चतुर्थी आरंभ",
+     "25 जनवरी, सुबह 8:10"
+    ],
+    [
+     "चतुर्थी समाप्त",
+     "26 जनवरी, सुबह 6:00"
+    ],
+    [
+     "चंद्रोदय",
+     "रात लगभग 9:16 (दिल्ली)"
+    ]
+   ],
+   "pie": "स्रोत: द्रिक पंचांग, नई दिल्ली। अपने शहर का समय स्थानीय पंचांग में देखें।"
+  },
+  {
+   "n": 2,
+   "tipo": "tarjeta",
+   "capitulo": "पूजा की तैयारी",
+   "segundos": 16,
+   "titulo_tarjeta": "पूजा की तैयारी",
+   "filas": [
+    [
+     "1",
+     "स्नान, साफ़ कपड़े, संकल्प"
+    ],
+    [
+     "2",
+     "चौकी पर गणेश जी की मूर्ति या चित्र"
+    ],
+    [
+     "3",
+     "दूर्वा, लाल फूल, रोली, अक्षत"
+    ],
+    [
+     "4",
+     "दीपक, मोदक या लड्डू का भोग"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "tipo": "tarjeta",
+   "capitulo": "पूजा और अर्घ्य",
+   "segundos": 16,
+   "titulo_tarjeta": "पूजा और चंद्र अर्घ्य",
+   "filas": [
+    [
+     "सुबह",
+     "स्नान, संकल्प, गणेश पूजा"
+    ],
+    [
+     "भोग",
+     "तिल और गुड़ (तिलकुट)"
+    ],
+    [
+     "चंद्रोदय",
+     "जल, दूध, अक्षत से अर्घ्य"
+    ],
+    [
+     "फिर",
+     "कथा, आरती, व्रत खोलें"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "tipo": "tarjeta",
+   "capitulo": "ध्यान रखें",
+   "segundos": 14,
+   "titulo_tarjeta": "ध्यान रखें",
+   "filas": [
+    [
+     "व्रत",
+     "अपनी क्षमता के अनुसार"
+    ],
+    [
+     "स्वास्थ्य",
+     "बुज़ुर्ग, गर्भवती, बीमार: डॉक्टर की सलाह"
+    ],
+    [
+     "भाव",
+     "श्रद्धा से की गई सरल पूजा भी पूरी"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "tipo": "cancion",
+   "capitulo": "मंत्र जाप",
+   "minutos": 10,
+   "seg_estrofa": 20,
+   "titulo_pantalla": {
+    "lineas": [
+     "ॐ गं गणपतये नमः"
+    ],
+    "sub": "सकट चौथ पर मंत्र जाप"
+   },
+   "letras": [
+    {
+     "deva": "ॐ गं गणपतये नमः",
+     "translit": "Om Gam Ganapataye Namah",
+     "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन"
+    },
+    {
+     "deva": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+     "translit": "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+     "sig": "हे वक्रतुंड महाकाय प्रभु, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें"
+    }
+   ]
+  }
+ ],
+ "descripcion": "सकट चौथ (लंबोदर संकष्टी चतुर्थी), सोमवार 25 जनवरी 2027: तिथि, चंद्रोदय का समय, पूजा विधि, और फिर शांत मंत्र जाप।\n\n• चतुर्थी आरंभ: 25 जनवरी, सुबह 8:10\n• चतुर्थी समाप्त: 26 जनवरी, सुबह 6:00\n• चंद्रोदय: रात लगभग 9:16 (दिल्ली)\nस्रोत: द्रिक पंचांग (नई दिल्ली)। चंद्रोदय का समय हर शहर में अलग होता है, अपने शहर का पंचांग देखें।\n\nSakat Chauth (Lambodara Sankashti) on Monday, 25 January 2027: tithi timings, moonrise (Delhi), puja and moon arghya, then a calm mantra jaap.\n\nव्रत अपनी क्षमता के अनुसार रखें; स्वास्थ्य संबंधी स्थिति में डॉक्टर की सलाह लें।\n\n{CAPITULOS}\n\nसंगीत और गायन AI टूल की मदद से बनाए गए हैं; मंत्र, श्लोक और अर्थ पारंपरिक ग्रंथों पर आधारित हैं। Music and singing were made with the help of AI tools; texts and meanings follow traditional sources.\n\n#SankashtiChaturthi #Ganesha #ChaturthiVrat"
+}

@@ -273,5 +273,278 @@
    "jai dev jai dev",
    "sukhkarta dukhharta"
   ]
+ },
+ {
+  "id": "s15_kubera",
+  "publicar": "2026-12-17T08:30:00Z",
+  "titulo": "कुबेर का घमंड और गणेश जी की भूख | लोक कथा",
+  "cabecera": "कुबेर का घमंड",
+  "sub": "गणेश जी की लोक कथा",
+  "deva": "सोने का महल\nऔर एक बालक की भूख",
+  "translit": "Ganesh Ji Aur Kuber",
+  "sig": "धन का घमंड टूटा, एक मुट्ठी चावल से — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 0,
+  "inicio": 20,
+  "video_largo": "13_kubera_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "कुबेर का घमंड और गणेश जी की भूख — लोक कथा।",
+  "tags": [
+   "ganesh kuber katha",
+   "ganesh ji ki kahani"
+  ]
+ },
+ {
+  "id": "s16_om_gam_c",
+  "publicar": "2026-12-18T08:30:00Z",
+  "titulo": "ॐ गं गणपतये नमः | सुबह का शांत जाप",
+  "cabecera": "सुबह का जाप",
+  "sub": "ॐ गं गणपतये नमः",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "Om Gam Ganapataye Namah",
+  "sig": "दिन की शुरुआत गणेश जी के नाम से",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 1,
+  "inicio": 50,
+  "video_largo": "05_om_gam",
+  "descripcion": "सुबह के लिए ॐ गं गणपतये नमः का शांत जाप, अर्थ सहित।",
+  "tags": [
+   "om gam ganapataye namah",
+   "morning ganesh mantra"
+  ]
+ },
+ {
+  "id": "s17_nirvighnam",
+  "publicar": "2026-12-19T08:30:00Z",
+  "titulo": "निर्विघ्नं कुरु मे देव का अर्थ | Vakratunda",
+  "cabecera": "निर्विघ्नं कुरु मे देव",
+  "sub": "श्लोक की दूसरी पंक्ति",
+  "deva": "निर्विघ्नं कुरु मे देव\nसर्वकार्येषु सर्वदा",
+  "translit": "Nirvighnam Kuru Me Deva, Sarvakaryeshu Sarvada",
+  "sig": "हे देव, मेरे सभी कार्य सदा बिना विघ्न के पूरे हों",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 5,
+  "inicio": 35,
+  "video_largo": "02_vakratunda",
+  "descripcion": "वक्रतुण्ड श्लोक की दूसरी पंक्ति का अर्थ।",
+  "tags": [
+   "vakratunda meaning",
+   "nirvighnam kuru me deva"
+  ]
+ },
+ {
+  "id": "s18_shukla_b",
+  "publicar": "2026-12-20T08:30:00Z",
+  "titulo": "शुक्लाम्बरधरं का अर्थ | शब्द दर शब्द",
+  "cabecera": "शुक्लाम्बरधरं का अर्थ",
+  "sub": "शब्द दर शब्द",
+  "deva": "शुक्लाम्बरधरं · शशिवर्णं\nचतुर्भुजम् · प्रसन्नवदनं",
+  "translit": "Shuklambaradharam · Shashivarnam · Chaturbhujam · Prasannavadanam",
+  "sig": "सफ़ेद वस्त्र वाले · चंद्र जैसे उज्ज्वल · चार भुजा · प्रसन्न मुख",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 10,
+  "inicio": 30,
+  "video_largo": "09_shuklambaradharam",
+  "descripcion": "शुक्लाम्बरधरं श्लोक के शब्दों का अर्थ।",
+  "tags": [
+   "shuklambaradharam meaning",
+   "ganesha shloka meaning"
+  ]
+ },
+ {
+  "id": "s19_modak",
+  "publicar": "2026-12-21T08:30:00Z",
+  "titulo": "गणेश जी को 21 मोदक क्यों चढ़ाते हैं? | कथा",
+  "cabecera": "21 मोदक क्यों?",
+  "sub": "माता अनसूया की कथा",
+  "deva": "एक मोदक\nऔर इक्कीस डकारें",
+  "translit": "Modak Ki Katha",
+  "sig": "ऋषि अत्रि के आश्रम की लोक कथा — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 3,
+  "inicio": 40,
+  "video_largo": "14_modak_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जी को 21 मोदक क्यों चढ़ाते हैं? लोक कथा।",
+  "tags": [
+   "21 modak ganesh",
+   "modak katha"
+  ]
+ },
+ {
+  "id": "s20_ekdant",
+  "publicar": "2026-12-22T08:30:00Z",
+  "titulo": "एक दंत दयावंत | जय गणेश देवा आरती | अर्थ",
+  "cabecera": "एक दंत दयावंत",
+  "sub": "आरती की दूसरी पंक्ति",
+  "deva": "एक दंत दयावंत चार भुजा धारी\nमाथे सिंदूर सोहे मूसे की सवारी",
+  "translit": "Ek Dant Dayavant Char Bhuja Dhari, Mathe Sindoor Sohe Muse Ki Savari",
+  "sig": "एक दाँत वाले, दयालु, चार भुजाओं वाले; माथे पर सिंदूर, मूषक की सवारी",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 6,
+  "inicio": 20,
+  "video_largo": "03_jai_ganesh_deva",
+  "descripcion": "जय गणेश देवा आरती की पंक्ति, अर्थ सहित।",
+  "tags": [
+   "jai ganesh deva aarti",
+   "ek dant dayavant"
+  ]
+ },
+ {
+  "id": "s21_tanno_danti",
+  "publicar": "2026-12-23T08:30:00Z",
+  "titulo": "तन्नो दन्ती प्रचोदयात् का अर्थ | गणेश गायत्री",
+  "cabecera": "तन्नो दन्ती प्रचोदयात्",
+  "sub": "गायत्री मंत्र की अंतिम पंक्ति",
+  "deva": "तन्नो दन्ती प्रचोदयात्",
+  "translit": "Tanno Danti Prachodayat",
+  "sig": "वे दन्ती, यानी गणेश जी, हमारी बुद्धि को सही दिशा में प्रेरित करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 8,
+  "inicio": 30,
+  "video_largo": "07_ganesh_gayatri",
+  "descripcion": "गणेश गायत्री मंत्र की अंतिम पंक्ति का अर्थ।",
+  "tags": [
+   "tanno danti prachodayat",
+   "ganesh gayatri meaning"
+  ]
+ },
+ {
+  "id": "s22_sankashti_dic",
+  "publicar": "2026-12-24T08:30:00Z",
+  "titulo": "अखुरथ संकष्टी 26 दिसंबर 2026 | चंद्रोदय समय",
+  "cabecera": "अखुरथ संकष्टी",
+  "sub": "शनिवार, 26 दिसंबर 2026",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "चतुर्थी: 26 दिसंबर 8:05 PM – 27 दिसंबर 5:13 PM (IST)",
+  "sig": "चंद्रोदय: रात लगभग 8:19 (दिल्ली) · अपने शहर का पंचांग देखें",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 3,
+  "inicio": 45,
+  "video_largo": "12_sankashti_dic",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "अखुरथ संकष्टी चतुर्थी, शनिवार 26 दिसंबर 2026: तिथि और चंद्रोदय (स्रोत: द्रिक पंचांग)।",
+  "tags": [
+   "akhuratha sankashti 2026",
+   "sankashti chaturthi december 2026"
+  ]
+ },
+ {
+  "id": "s23_ratnakhachit",
+  "publicar": "2026-12-25T08:30:00Z",
+  "titulo": "रत्नखचित फरा तुज गौरीकुमरा | सुखकर्ता आरती",
+  "cabecera": "रत्नखचित फरा",
+  "sub": "सुखकर्ता आरती का दूसरा छंद",
+  "deva": "रत्नखचित फरा तुज गौरीकुमरा\nचंदनाची उटी कुंकुमकेशरा",
+  "translit": "Ratnakhachit Phara Tuj Gaurikumara, Chandanachi Uti Kumkumkeshara",
+  "sig": "हे गौरी पुत्र, रत्नों से जड़ा आसन; चंदन, कुमकुम और केसर का लेप",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 9,
+  "inicio": 25,
+  "video_largo": "08_sukhkarta",
+  "descripcion": "सुखकर्ता आरती का दूसरा छंद, हिंदी अर्थ के साथ।",
+  "tags": [
+   "sukhkarta dukhharta",
+   "ganpati aarti marathi"
+  ]
+ },
+ {
+  "id": "s24_sankashti_hoy",
+  "publicar": "2026-12-26T08:30:00Z",
+  "titulo": "आज अखुरथ संकष्टी | चंद्रोदय के बाद अर्घ्य",
+  "cabecera": "आज संकष्टी चतुर्थी",
+  "sub": "चंद्रोदय: रात लगभग 8:19 (दिल्ली)",
+  "deva": "ॐ सोमाय नमः",
+  "translit": "Om Somaya Namah",
+  "sig": "चंद्रोदय के बाद जल, दूध और अक्षत से अर्घ्य, फिर व्रत खोलें",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 0,
+  "inicio": 70,
+  "video_largo": "12_sankashti_dic",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "आज अखुरथ संकष्टी चतुर्थी: चंद्रोदय के बाद अर्घ्य (स्रोत: द्रिक पंचांग)।",
+  "tags": [
+   "sankashti chaturthi today",
+   "akhuratha sankashti"
+  ]
+ },
+ {
+  "id": "s25_jaap_tips",
+  "publicar": "2026-12-27T08:30:00Z",
+  "titulo": "गणेश मंत्र जाप कैसे करें? | 3 आसान बातें",
+  "cabecera": "जाप कैसे करें?",
+  "sub": "ॐ गं गणपतये नमः",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "शांत जगह · सीधे बैठें · हर मनके पर एक बार",
+  "sig": "एक माला = 108 बार · मन को अर्थ पर रखें",
+  "musica": "contenido/05_om_gam/musica/*.mp3",
+  "pista": 4,
+  "inicio": 20,
+  "video_largo": "05_om_gam",
+  "descripcion": "गणेश मंत्र जाप करने की 3 आसान बातें।",
+  "tags": [
+   "ganesh mantra jaap kaise kare",
+   "om gam ganapataye namah"
+  ]
+ },
+ {
+  "id": "s26_kartikeya",
+  "publicar": "2026-12-28T08:30:00Z",
+  "titulo": "गणेश जी ने संसार की परिक्रमा कैसे की? | कथा",
+  "cabecera": "संसार की परिक्रमा",
+  "sub": "गणेश और कार्तिकेय की कथा",
+  "deva": "मोर पर कार्तिकेय\nमूषक पर गणेश",
+  "translit": "Ganesh Kartikeya Katha",
+  "sig": "ज्ञान का फल किसे मिला? — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 11,
+  "inicio": 30,
+  "video_largo": "15_kartikeya_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश और कार्तिकेय की परिक्रमा की कथा।",
+  "tags": [
+   "ganesh kartikeya story",
+   "ganesha parikrama"
+  ]
+ },
+ {
+  "id": "s27_syamantak",
+  "publicar": "2026-12-29T08:30:00Z",
+  "titulo": "स्यमंतक मणि और श्री कृष्ण पर कलंक | कथा",
+  "cabecera": "स्यमंतक मणि",
+  "sub": "गणेश चतुर्थी की कथा",
+  "deva": "चाँद देखा\nऔर लगा झूठा कलंक",
+  "translit": "Syamantak Mani Katha",
+  "sig": "भागवत पुराण की कथा — पूरी कहानी चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 7,
+  "inicio": 45,
+  "video_largo": "06_chandra_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "स्यमंतक मणि और श्री कृष्ण पर लगे झूठे कलंक की कथा।",
+  "tags": [
+   "syamantak mani katha",
+   "ganesh chaturthi moon story"
+  ]
+ },
+ {
+  "id": "s28_dwarpal",
+  "publicar": "2026-12-30T08:30:00Z",
+  "titulo": "द्वारपाल गणेश | गणेश जी के जन्म की कथा",
+  "cabecera": "द्वारपाल गणेश",
+  "sub": "शिव पुराण की कथा",
+  "deva": "माता पार्वती का आदेश\nकोई अंदर न आए",
+  "translit": "Ganesh Ji Ki Janm Katha",
+  "sig": "गणेश जी के जन्म की पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 2,
+  "inicio": 55,
+  "video_largo": "01_janm",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "द्वारपाल गणेश — शिव पुराण में गणेश जी के जन्म की कथा।",
+  "tags": [
+   "ganesh janm katha",
+   "ganesh ji ki katha"
+  ]
  }
 ]

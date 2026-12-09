@@ -1,0 +1,82 @@
+{
+ "id": "13_kubera_katha",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2026-12-16T13:30:00Z",
+ "titulo": "कुबेर का घमंड और गणेश जी की भूख | Ganesh Ji Aur Kuber Ki Katha",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "कुबेर का",
+   "घमंड"
+  ],
+  "gancho": "गणेश जी की भूख",
+  "insignia": "कथा",
+  "paleta": "azafran",
+  "imagen": "06"
+ },
+ "tags": [
+  "गणेश जी की कथा",
+  "कुबेर और गणेश",
+  "ganesh kuber katha",
+  "ganesh ji ki kahani",
+  "ganesha and kubera story",
+  "ganesh katha in hindi",
+  "गणेश कथा",
+  "ganesha"
+ ],
+ "fuente": "यह कथा लोक परंपरा में अलग-अलग रूपों में सुनाई जाती है।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "घमंडी कुबेर",
+   "texto": "धन के देवता कुबेर के पास अपार संपत्ति थी। सोने के महल, रत्नों के भंडार, और अनगिनत सेवक। धीरे-धीरे कुबेर के मन में घमंड आ गया। उन्हें लगने लगा कि तीनों लोकों में उनसे बड़ा धनवान और उनसे बड़ा दानी कोई नहीं। एक दिन उन्होंने सोचा, क्यों न सब देवताओं को अपना वैभव दिखाया जाए।",
+   "prompt_imagen": "Proud Kubera, god of wealth, in a golden palace full of jewels and treasures, servants bowing. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "कैलाश पर निमंत्रण",
+   "texto": "कुबेर कैलाश पर्वत पहुँचे, और भगवान शिव से बोले, प्रभु, मैंने एक भव्य भोज रखा है। आप और माता पार्वती पधारें, तो मेरा सम्मान बढ़ेगा। भगवान शिव मुस्कुराए। वे कुबेर के मन का घमंड समझ गए थे। उन्होंने कहा, हम तो नहीं आ पाएँगे, पर हमारे पुत्र गणेश आपके भोज में आएँगे। बस ध्यान रखना, उसे बहुत भूख लगती है।",
+   "prompt_imagen": "Kubera inviting Lord Shiva and Parvati on snowy Mount Kailash, Shiva smiling knowingly, young Ganesha nearby. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "भोज की शुरुआत",
+   "texto": "कुबेर हँसे और बोले, प्रभु, मेरे भंडार में इतना भोजन है, कि पूरी सेना का पेट भर जाए। एक बालक क्या खा लेगा। अगले दिन बाल गणेश कुबेर के महल पहुँचे। सोने की थालियों में सैकड़ों पकवान परोसे गए। गणेश जी ने खाना शुरू किया, और देखते ही देखते थाली पर थाली खाली होने लगी।",
+   "prompt_imagen": "Young Lord Ganesha seated at a grand feast in Kubera's golden palace, endless plates of sweets and dishes. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "खत्म होता भंडार",
+   "texto": "रसोइए दौड़-दौड़ कर भोजन लाते रहे, पर गणेश जी की भूख कम नहीं हुई। पूरा रसोईघर खाली हो गया, फिर अनाज के भंडार भी खाली हो गए। गणेश जी बोले, कुबेर जी, मुझे अभी भी भूख लगी है। अब कुबेर घबरा गए। उनके चेहरे का घमंड डर में बदलने लगा।",
+   "prompt_imagen": "Worried Kubera watching empty kitchens and storerooms while young Ganesha asks for more food. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "महल भी नहीं बचा",
+   "texto": "कहते हैं, जब भोजन खत्म हो गया, तो गणेश जी ने महल की सजावट और बर्तनों की ओर देखा। कुबेर डर गए, कि अब उनका पूरा वैभव ही खत्म हो जाएगा। उन्हें समझ आ गया, कि उनका धन कितना भी हो, वह इस छोटे से बालक की भूख नहीं मिटा सकता।",
+   "prompt_imagen": "Kubera frightened as young Ganesha looks at the golden palace decorations, dramatic lighting. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "शिव जी की शरण",
+   "texto": "कुबेर भागते हुए कैलाश पहुँचे, और भगवान शिव के चरणों में गिर पड़े। बोले, प्रभु, मुझे क्षमा करें। मेरा सारा भंडार खत्म हो गया, पर गणेश की भूख नहीं मिटी। भगवान शिव ने शांति से कहा, कुबेर, भूख भोजन की मात्रा से नहीं मिटती। प्रेम और नम्रता से दिया गया थोड़ा सा भोजन भी काफ़ी होता है।",
+   "prompt_imagen": "Kubera kneeling at the feet of Lord Shiva on Kailash asking forgiveness, Shiva calm and compassionate. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "मुट्ठी भर चावल",
+   "texto": "भगवान शिव ने कुबेर को एक मुट्ठी भुने हुए चावल दिए, और कहा, यह प्रेम से गणेश को खिलाओ। कुबेर लौटे, और इस बार बिना घमंड के, हाथ जोड़कर, वह मुट्ठी भर चावल गणेश जी को अर्पित किए। जैसे ही गणेश जी ने वह चावल खाए, उनकी भूख शांत हो गई, और वे प्रसन्न होकर मुस्कुराने लगे।",
+   "prompt_imagen": "Humble Kubera offering a handful of puffed rice with folded hands to a smiling, satisfied young Ganesha. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "कथा की सीख",
+   "texto": "इस कथा की सीख बहुत सरल है। भगवान को धन का दिखावा नहीं, सच्चा भाव चाहिए। घमंड से दिया गया बड़ा भोज भी कम पड़ जाता है, और नम्रता से दिया गया थोड़ा सा भी पूरा हो जाता है। इसीलिए गणेश जी की पूजा में दूर्वा और थोड़ा सा प्रसाद भी प्रेम से चढ़ाया जाता है। जय श्री गणेश।",
+   "prompt_imagen": "Lord Ganesha blessing a humble family offering durva grass and a small sweet at home, warm oil lamp light. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  }
+ ],
+ "descripcion": "धन के देवता कुबेर को अपने धन पर घमंड हो गया। उन्होंने भव्य भोज रखा, पर बाल गणेश की भूख उनका पूरा भंडार भी नहीं मिटा सका। फिर एक मुट्ठी चावल से क्या हुआ? गणेश जी और कुबेर की लोक कथा, और उसकी सीख।\n\nध्यान दें: यह कथा लोक परंपरा में अलग-अलग रूपों में सुनाई जाती है।\n\n{CAPITULOS}\n\nThe story of Kubera's pride and young Ganesha's hunger, a popular folk tale, narrated in Hindi.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#GaneshKatha #Ganesha #Kubera",
+ "publicar_texto": "miercoles 16 dic 2026, 7:00 pm hora de India"
+}

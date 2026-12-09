@@ -1,0 +1,82 @@
+{
+ "id": "15_kartikeya_katha",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2026-12-27T13:30:00Z",
+ "titulo": "गणेश और कार्तिकेय की परिक्रमा | ज्ञान के फल की कथा | Ganesh Kartikeya Katha",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "संसार की",
+   "परिक्रमा"
+  ],
+  "gancho": "किसे मिला फल?",
+  "insignia": "कथा",
+  "paleta": "jade",
+  "imagen": "08"
+ },
+ "tags": [
+  "गणेश और कार्तिकेय की कथा",
+  "ganesh kartikeya story",
+  "gyan phal katha",
+  "ganesha parikrama story",
+  "ganesh ji ki katha",
+  "माता पिता की परिक्रमा",
+  "ganesh katha in hindi",
+  "ganesha"
+ ],
+ "fuente": "यह कथा विशेष रूप से दक्षिण भारत की परंपरा में प्रसिद्ध है और पुराणों व लोक परंपरा में अलग-अलग रूपों में मिलती है।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "नारद मुनि का फल",
+   "texto": "एक दिन देवर्षि नारद कैलाश पर्वत पहुँचे। उनके हाथ में एक अनोखा फल था, जिसे ज्ञान का फल कहा जाता था। उन्होंने वह फल भगवान शिव को भेंट किया। भगवान शिव ने सोचा, यह फल अपने पुत्रों को दूँ। पर फल एक था, और पुत्र दो, गणेश और कार्तिकेय।",
+   "prompt_imagen": "Sage Narada offering a glowing divine fruit to Lord Shiva and Parvati on Mount Kailash, Ganesha and Kartikeya watching. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "एक शर्त",
+   "texto": "माता पार्वती ने कहा, जो सबसे पहले पूरे संसार की तीन परिक्रमा करके लौटेगा, फल उसी का होगा। यह सुनते ही कार्तिकेय बहुत प्रसन्न हुए। उनका वाहन था तेज़ उड़ने वाला मोर। उन्हें लगा, यह प्रतियोगिता तो वे पल भर में जीत लेंगे।",
+   "prompt_imagen": "Goddess Parvati announcing the contest, young Kartikeya excited beside his peacock, Ganesha thoughtful with his mouse. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "मोर पर कार्तिकेय",
+   "texto": "कार्तिकेय तुरंत अपने मोर पर बैठे, और आकाश में उड़ गए। वे पर्वतों, नदियों, समुद्रों और जंगलों के ऊपर से उड़ते हुए, पूरी पृथ्वी की परिक्रमा करने लगे। उनके मन में बस एक ही बात थी, सबसे पहले लौटना है।",
+   "prompt_imagen": "Young Kartikeya flying across the sky on his majestic peacock over mountains, rivers and oceans. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "गणेश जी की सोच",
+   "texto": "उधर गणेश जी शांत बैठे थे। उनका वाहन तो छोटा सा मूषक था। वे जानते थे, मूषक पर बैठकर संसार की परिक्रमा में बहुत समय लगेगा। पर गणेश जी को बुद्धि का देवता यूँ ही नहीं कहा जाता। उन्होंने कुछ पल सोचा, और फिर मुस्कुराए।",
+   "prompt_imagen": "Young Lord Ganesha sitting calmly with his small mouse, thinking deeply, gentle smile, Kailash background. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "माता-पिता की परिक्रमा",
+   "texto": "गणेश जी उठे, और अपने माता-पिता से बोले, कृपया एक साथ बैठिए। फिर उन्होंने हाथ जोड़कर, भगवान शिव और माता पार्वती की तीन बार परिक्रमा की, और उनके चरणों में प्रणाम किया।",
+   "prompt_imagen": "Young Ganesha walking around seated Lord Shiva and Goddess Parvati with folded hands, devotion, divine glow. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "गणेश जी का उत्तर",
+   "texto": "भगवान शिव ने पूछा, गणेश, तुमने संसार की परिक्रमा क्यों नहीं की? गणेश जी ने विनम्रता से कहा, पिताजी, मेरे लिए तो आप दोनों ही पूरा संसार हैं। परंपरा में माना जाता है, कि माता-पिता की सेवा और परिक्रमा, सारे तीर्थों के बराबर है। यह उत्तर सुनकर भगवान शिव और माता पार्वती बहुत प्रसन्न हुए, और उन्होंने ज्ञान का फल गणेश जी को दे दिया।",
+   "prompt_imagen": "Lord Shiva and Parvati joyfully giving the divine fruit to young Ganesha, who bows humbly. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "कार्तिकेय की वापसी",
+   "texto": "कुछ समय बाद कार्तिकेय थके हुए लौटे, तो देखा कि फल गणेश जी के हाथ में है। सारी बात जानकर उन्हें बुरा लगा, और वे कैलाश छोड़कर दक्षिण की ओर चले गए। दक्षिण भारत की परंपरा में कहा जाता है, कि वे पलनी पर्वत पर जाकर रहे, जहाँ आज भी उनका प्रसिद्ध मंदिर है।",
+   "prompt_imagen": "Young Kartikeya returning tired on his peacock, then standing alone on a southern hill at sunset, temple in distance. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "कथा की सीख",
+   "texto": "इस कथा की सीख यह है, कि बुद्धि शक्ति से बड़ी है, और माता-पिता का सम्मान सबसे बड़ा तीर्थ है। इसीलिए गणेश जी को बुद्धि और विवेक का देवता माना जाता है, और हर शुभ काम से पहले उनकी पूजा होती है। जय श्री गणेश।",
+   "prompt_imagen": "Lord Ganesha holding the divine fruit, blessing with a smile, Shiva and Parvati behind him, serene light. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  }
+ ],
+ "descripcion": "नारद मुनि ज्ञान का एक फल लाए, और शर्त रखी गई, कि जो पहले संसार की परिक्रमा करेगा, फल उसी का होगा। कार्तिकेय मोर पर उड़ गए, और गणेश जी ने क्या किया? माता-पिता की परिक्रमा की प्रसिद्ध कथा।\n\nध्यान दें: यह कथा विशेष रूप से दक्षिण भारत की परंपरा में प्रसिद्ध है और पुराणों व लोक परंपरा में अलग-अलग रूपों में मिलती है।\n\n{CAPITULOS}\n\nThe story of Ganesha and Kartikeya's race around the world and the fruit of knowledge, narrated in Hindi.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#GaneshKatha #Kartikeya #Ganesha",
+ "publicar_texto": "domingo 27 dic 2026, 7:00 pm hora de India"
+}
