@@ -1,0 +1,107 @@
+{
+ "id": "19_mushak_vahan",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2027-01-03T13:30:00Z",
+ "publicar_texto": "domingo 3 ene 2027, 7:00 pm hora de India",
+ "titulo": "गणेश जी का वाहन मूषक कैसे बना? | मूषक की कथा | Ganesha Mushak Vahan Katha",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "मूषक कैसे",
+   "बना वाहन?"
+  ],
+  "gancho": "घमंड की कथा",
+  "insignia": "कथा",
+  "paleta": "jade",
+  "imagen": "06"
+ },
+ "tags": [
+  "गणेश जी का वाहन मूषक",
+  "ganesh mushak katha",
+  "mushak vahan story",
+  "मूषक की कथा",
+  "krauncha gandharva",
+  "ganesh ji ki katha",
+  "ganesh katha in hindi",
+  "ganesha"
+ ],
+ "fuente": "यह कथा गणेश पुराण की परंपरा में मिलती है; मूषक वाहन की कथा अलग-अलग ग्रंथों और क्षेत्रों में अलग रूपों में सुनाई जाती है।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "एक छोटा सा वाहन",
+   "texto": "गणेश जी का वाहन एक छोटा सा मूषक है। इतने विशाल देव, और इतना छोटा वाहन? इसके पीछे एक सुंदर कथा है, जो गणेश पुराण की परंपरा में सुनाई जाती है।",
+   "prompt_imagen": "Lord Ganesha seated gracefully with a small mouse at his feet, temple setting. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "गंधर्व क्रौंच",
+   "texto": "कथा के अनुसार, क्रौंच नाम का एक गंधर्व था। एक दिन इंद्र की सभा में, उसका पैर गलती से वामदेव मुनि के पैर पर पड़ गया। मुनि क्रोधित हो गए, और उन्होंने क्रौंच को चूहा बन जाने का श्राप दे दिया।",
+   "prompt_imagen": "A celestial gandharva in Indra's royal court accidentally stepping near an angry sage. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "विशाल मूषक",
+   "texto": "क्रौंच ने क्षमा माँगी, पर श्राप टल नहीं सकता था। मुनि ने कहा, एक दिन गणेश जी तुम्हें अपनाएँगे। क्रौंच एक विशाल और बलवान मूषक बन गया, पहाड़ जैसा बड़ा, जो जहाँ जाता, सब कुछ तहस-नहस कर देता।",
+   "prompt_imagen": "A giant mythical mouse as big as a hill in an ancient forest, dramatic but not scary, storybook style. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "पराशर ऋषि का आश्रम",
+   "texto": "वह विशाल मूषक पराशर ऋषि के आश्रम में जा पहुँचा। उसने अन्न के भंडार खा डाले, वस्त्र कुतर डाले, और आश्रम में बड़ा उत्पात मचा दिया। ऋषि और आश्रमवासी परेशान हो गए।",
+   "prompt_imagen": "A peaceful forest hermitage in disarray, grain pots spilled, sages looking worried. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "गणेश जी का पाश",
+   "texto": "उन दिनों गणेश जी पराशर ऋषि के आश्रम में ही थे। उन्होंने यह उत्पात देखा, और अपना पाश फेंका। वह पाश दूर तक गया, मूषक के गले में पड़ा, और उसे खींचकर गणेश जी के सामने ले आया।",
+   "prompt_imagen": "Lord Ganesha throwing his divine noose (pasha) glowing with light, calm and powerful. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "मूषक का घमंड",
+   "texto": "मूषक घबरा गया, पर उसका घमंड अभी बाकी था। गणेश जी ने कहा, जो चाहो वर माँग लो। मूषक ने घमंड से कहा, मुझे कुछ नहीं चाहिए, आप चाहें तो मुझसे वर माँग लीजिए।",
+   "prompt_imagen": "A proud large mouse standing before a smiling Lord Ganesha in the hermitage. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "वाहन बना मूषक",
+   "texto": "गणेश जी मुस्कुराए और बोले, ठीक है, तुम मेरे वाहन बन जाओ। जैसे ही गणेश जी उस पर बैठे, उनका भार इतना बढ़ गया, कि मूषक दबने लगा। तब उसका घमंड टूटा, और उसने विनती की, प्रभु, अपना भार मेरे योग्य कर दीजिए। गणेश जी ने कृपा की, और तब से मूषक उनका प्रिय वाहन बन गया।",
+   "prompt_imagen": "Lord Ganesha riding happily on his mouse vahana, divine glow, devotional art. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "कथा की सीख",
+   "texto": "इस कथा की सीख यह है, कि घमंड चाहे कितना भी बड़ा हो, सच्ची शरण में आकर ही शांत होता है। और यह भी, कि भगवान के लिए कोई भी छोटा नहीं। जो एक छोटा सा मूषक था, वह आज गणेश जी के साथ हर पूजा में पूजा जाता है। जय श्री गणेश।",
+   "prompt_imagen": "Devotees offering flowers to Ganesha and his mouse at a home shrine, oil lamps. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 9,
+   "tipo": "cancion",
+   "capitulo": "मंत्र जाप",
+   "minutos": 5,
+   "seg_estrofa": 20,
+   "titulo_pantalla": {
+    "lineas": [
+     "ॐ गं गणपतये नमः"
+    ],
+    "sub": "कथा के बाद शांत मंत्र जाप"
+   },
+   "letras": [
+    {
+     "deva": "ॐ गं गणपतये नमः",
+     "translit": "Om Gam Ganapataye Namah",
+     "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन"
+    },
+    {
+     "deva": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+     "translit": "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+     "sig": "हे वक्रतुंड महाकाय प्रभु, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें"
+    }
+   ]
+  }
+ ],
+ "descripcion": "गणेश जी का वाहन एक छोटा सा मूषक क्यों है? गंधर्व क्रौंच, वामदेव मुनि का श्राप, और पराशर ऋषि के आश्रम की कथा। कथा के अंत में शांत मंत्र जाप।\n\nध्यान दें: यह कथा गणेश पुराण की परंपरा में मिलती है; मूषक वाहन की कथा अलग-अलग ग्रंथों और क्षेत्रों में अलग रूपों में सुनाई जाती है।\n\n{CAPITULOS}\n\nHow the mouse became Lord Ganesha's vahana, a story from the Ganesha Purana tradition narrated in Hindi, followed by a calm mantra jaap.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#GaneshKatha #Mushak #Ganesha"
+}

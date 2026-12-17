@@ -1,0 +1,107 @@
+{
+ "id": "21_tulsi_ganesh",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2027-01-17T13:30:00Z",
+ "publicar_texto": "domingo 17 ene 2027, 7:00 pm hora de India",
+ "titulo": "गणेश जी को तुलसी क्यों नहीं चढ़ाते? | तुलसी और गणेश की कथा | Ganesha Tulsi Katha",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "तुलसी क्यों",
+   "नहीं चढ़ाते?"
+  ],
+  "gancho": "गणेश पूजा का नियम",
+  "insignia": "कथा",
+  "paleta": "jade",
+  "imagen": "03"
+ },
+ "tags": [
+  "गणेश जी को तुलसी क्यों नहीं चढ़ाते",
+  "ganesh tulsi katha",
+  "tulsi ganesh story",
+  "गणेश पूजा में तुलसी",
+  "ganesh puja niyam",
+  "ganesh ji ki katha",
+  "ganesh katha in hindi",
+  "ganesha"
+ ],
+ "fuente": "यह कथा ब्रह्मवैवर्त पुराण की परंपरा से जुड़ी मानी जाती है और लोक परंपरा में अलग-अलग रूपों में सुनाई जाती है।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "एक सवाल",
+   "texto": "गणेश जी की पूजा में दूर्वा, लाल फूल और मोदक चढ़ते हैं। पर परंपरा में कहा जाता है, कि गणेश जी को तुलसी नहीं चढ़ाई जाती। ऐसा क्यों? इसके पीछे एक प्राचीन कथा है।",
+   "prompt_imagen": "A puja plate with durva grass, red hibiscus flowers and modaks before Ganesha, a tulsi plant in the background. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "गंगा का किनारा",
+   "texto": "कथा के अनुसार, एक बार गणेश जी गंगा के किनारे ध्यान में बैठे थे। उनका रूप तेजस्वी था, शरीर पर चंदन, गले में रत्नों की माला। उसी समय, राजा धर्मध्वज की पुत्री तुलसी, तीर्थ यात्रा करते हुए वहाँ से गुज़रीं।",
+   "prompt_imagen": "Young Lord Ganesha meditating peacefully on the bank of the river Ganga at dawn. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "तुलसी का प्रस्ताव",
+   "texto": "तुलसी गणेश जी के रूप से प्रभावित हुईं। उन्होंने गणेश जी का ध्यान भंग किया, और उनसे विवाह का प्रस्ताव रखा। गणेश जी ने विनम्रता से कहा, मैं इस समय ब्रह्मचर्य के मार्ग पर हूँ, विवाह नहीं कर सकता।",
+   "prompt_imagen": "A graceful princess speaking respectfully to meditating Ganesha by the river. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "दो श्राप",
+   "texto": "तुलसी को यह उत्तर अच्छा नहीं लगा। क्रोध में उन्होंने कहा, आपके दो विवाह होंगे। ध्यान भंग होने से गणेश जी भी अप्रसन्न हुए, और उन्होंने कहा, तुम्हारा विवाह एक असुर से होगा।",
+   "prompt_imagen": "Dramatic moment by the river, the princess upset and Ganesha serious, clouds gathering, devotional art. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "तुलसी का पछतावा",
+   "texto": "यह सुनकर तुलसी को अपनी भूल का एहसास हुआ। उन्होंने गणेश जी से क्षमा माँगी। गणेश जी का मन शांत हुआ। उन्होंने कहा, तुम्हारा विवाह शंखचूड़ नाम के असुर से होगा, पर बाद में तुम एक पवित्र पौधे के रूप में पूजी जाओगी।",
+   "prompt_imagen": "The princess with folded hands asking forgiveness, Ganesha softening with a gentle smile. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "पवित्र तुलसी",
+   "texto": "गणेश जी ने कहा, तुम भगवान विष्णु और श्री कृष्ण को अत्यंत प्रिय होगी, और उनकी पूजा तुम्हारे बिना अधूरी मानी जाएगी। पर मेरी पूजा में तुम्हें नहीं चढ़ाया जाएगा। इसीलिए परंपरा में गणेश पूजा में तुलसी नहीं चढ़ाई जाती।",
+   "prompt_imagen": "A sacred tulsi plant in a decorated courtyard pot with a diya, soft morning light. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "दूर्वा का महत्व",
+   "texto": "गणेश जी को सबसे प्रिय है दूर्वा घास। इक्कीस दूर्वा चढ़ाने की परंपरा बहुत प्रसिद्ध है। साथ में लाल फूल, सिंदूर, और मोदक का भोग लगाया जाता है।",
+   "prompt_imagen": "Hands offering bundles of durva grass and red flowers to a Ganesha idol. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "कथा की सीख",
+   "texto": "इस कथा की सीख यह है, कि क्रोध में कहे गए शब्द लौटते नहीं। और यह भी, कि सच्चा पछतावा क्रोध को भी कृपा में बदल देता है। हर देवता की पूजा की अपनी परंपरा है, उसे श्रद्धा से निभाना ही भक्ति है। जय श्री गणेश।",
+   "prompt_imagen": "Lord Ganesha blessing devotees with a calm smile, durva and flowers before him. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 9,
+   "tipo": "cancion",
+   "capitulo": "मंत्र जाप",
+   "minutos": 5,
+   "seg_estrofa": 20,
+   "titulo_pantalla": {
+    "lineas": [
+     "ॐ गं गणपतये नमः"
+    ],
+    "sub": "कथा के बाद शांत मंत्र जाप"
+   },
+   "letras": [
+    {
+     "deva": "ॐ गं गणपतये नमः",
+     "translit": "Om Gam Ganapataye Namah",
+     "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन"
+    },
+    {
+     "deva": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+     "translit": "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+     "sig": "हे वक्रतुंड महाकाय प्रभु, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें"
+    }
+   ]
+  }
+ ],
+ "descripcion": "गणेश जी की पूजा में तुलसी क्यों नहीं चढ़ाई जाती? गंगा किनारे गणेश जी और तुलसी की प्राचीन कथा, और गणेश जी को दूर्वा क्यों प्रिय है। कथा के अंत में शांत मंत्र जाप।\n\nध्यान दें: यह कथा ब्रह्मवैवर्त पुराण की परंपरा से जुड़ी मानी जाती है और लोक परंपरा में अलग-अलग रूपों में सुनाई जाती है।\n\n{CAPITULOS}\n\nWhy tulsi is traditionally not offered to Lord Ganesha: the story of Ganesha and Tulsi narrated in Hindi, followed by a calm mantra jaap.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#GaneshKatha #Tulsi #Ganesha"
+}

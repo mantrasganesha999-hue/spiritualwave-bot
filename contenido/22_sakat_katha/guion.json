@@ -1,0 +1,108 @@
+{
+ "id": "22_sakat_katha",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2027-01-24T13:30:00Z",
+ "publicar_texto": "domingo 24 ene 2027, 7:00 pm hora de India",
+ "titulo": "सकट चौथ की कथा | बुढ़िया माई और गणेश जी | Sakat Chauth Vrat Katha 2027",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "सकट चौथ",
+   "की कथा"
+  ],
+  "gancho": "एक वरदान, सब कुछ",
+  "insignia": "व्रत कथा",
+  "paleta": "noche",
+  "imagen": "05",
+  "fecha": "25 जनवरी"
+ },
+ "tags": [
+  "सकट चौथ की कथा",
+  "sakat chauth katha",
+  "sakat chauth vrat katha 2027",
+  "sakat chauth 2027",
+  "बुढ़िया माई की कथा",
+  "sankashti chaturthi katha",
+  "ganesh ji ki katha",
+  "ganesha"
+ ],
+ "fuente": "यह लोक कथा सकट चौथ और संकष्टी व्रत पर सुनाई जाती है; अलग-अलग क्षेत्रों में इसके अलग रूप प्रचलित हैं।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "सकट चौथ",
+   "texto": "माघ महीने के कृष्ण पक्ष की चतुर्थी को सकट चौथ मनाई जाती है। इस दिन माताएँ अपनी संतान और परिवार के सुख के लिए व्रत रखती हैं, और रात को चंद्रमा को अर्घ्य देकर व्रत खोलती हैं। इस व्रत के साथ यह कथा सुनी जाती है।",
+   "prompt_imagen": "Women performing Sakat Chauth puja at night offering water to the rising moon, diya and til laddoos. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "बुढ़िया माई",
+   "texto": "लोक कथा के अनुसार, एक गाँव में एक बूढ़ी माई रहती थी। उसकी आँखों की रोशनी चली गई थी। घर में उसका बेटा और बहू थे, और बड़ी गरीबी थी। पर माई हर दिन सच्चे मन से गणेश जी की पूजा करती थी।",
+   "prompt_imagen": "An elderly village woman praying devotedly before a small Ganesha shrine in a simple hut. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "गणेश जी प्रकट हुए",
+   "texto": "माई की भक्ति देखकर गणेश जी प्रसन्न हुए। वे माई के सामने प्रकट हुए और बोले, माई, जो चाहो एक वरदान माँग लो। माई ने कहा, प्रभु, मुझे माँगना नहीं आता। मैं कल अपने बेटे और बहू से पूछकर बताऊँगी।",
+   "prompt_imagen": "Lord Ganesha appearing in divine light before the elderly woman in her hut. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "सबकी अलग इच्छा",
+   "texto": "माई ने बेटे से पूछा। बेटे ने कहा, माँ, धन माँग लो। बहू से पूछा, तो बहू ने कहा, एक पोता माँग लो। पड़ोसन ने कहा, अपनी आँखों की रोशनी माँग लो। माई सोच में पड़ गई, वरदान तो एक ही है।",
+   "prompt_imagen": "The elderly woman talking with her son, daughter-in-law and a neighbour in a village courtyard. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "एक वरदान",
+   "texto": "अगले दिन गणेश जी फिर आए। माई ने हाथ जोड़कर कहा, प्रभु, मुझे यह वर दीजिए, कि मैं अपनी आँखों से अपने पोते को सोने के कटोरे में दूध पीते देखूँ, और मेरा परिवार सुखी रहे।",
+   "prompt_imagen": "The elderly woman with folded hands asking a boon from smiling Lord Ganesha. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "गणेश जी की मुस्कान",
+   "texto": "गणेश जी मुस्कुराए। उन्होंने कहा, माई, तुमने तो एक ही वर में सब कुछ माँग लिया। आँखों की रोशनी, पोता, धन और परिवार का सुख। तुम्हारी सच्ची भक्ति के लिए, तथास्तु।",
+   "prompt_imagen": "Lord Ganesha smiling and blessing with raised hand, golden light filling the hut. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "घर में खुशियाँ",
+   "texto": "माई की आँखों की रोशनी लौट आई। समय के साथ घर में धन आया, और बहू की गोद भर गई। माई ने अपनी आँखों से पोते को सोने के कटोरे में दूध पीते देखा। पूरा परिवार गणेश जी का आभारी हुआ।",
+   "prompt_imagen": "A happy village family, the grandmother smiling at a baby drinking milk from a golden bowl. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "कथा की सीख",
+   "texto": "इस कथा की सीख यह है, कि सच्ची भक्ति और समझदारी से की गई प्रार्थना पूरे परिवार का भला करती है। सकट चौथ पर माताएँ यही कामना करती हैं, कि उनकी संतान और परिवार सदा सुखी रहें। जय श्री गणेश।",
+   "prompt_imagen": "Mothers praying to Lord Ganesha with their children, moonlit night, diyas glowing. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 9,
+   "tipo": "cancion",
+   "capitulo": "मंत्र जाप",
+   "minutos": 5,
+   "seg_estrofa": 20,
+   "titulo_pantalla": {
+    "lineas": [
+     "ॐ गं गणपतये नमः"
+    ],
+    "sub": "सकट चौथ पर मंत्र जाप"
+   },
+   "letras": [
+    {
+     "deva": "ॐ गं गणपतये नमः",
+     "translit": "Om Gam Ganapataye Namah",
+     "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन"
+    },
+    {
+     "deva": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+     "translit": "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+     "sig": "हे वक्रतुंड महाकाय प्रभु, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें"
+    }
+   ]
+  }
+ ],
+ "descripcion": "सकट चौथ, सोमवार 25 जनवरी 2027 (द्रिक पंचांग, नई दिल्ली)। व्रत पर सुनी जाने वाली बुढ़िया माई और गणेश जी की लोक कथा, और कथा के बाद शांत मंत्र जाप।\n\nपूजा विधि और चंद्रोदय का समय: https://youtu.be/xyg8F2K1f9s\n\nध्यान दें: यह लोक कथा सकट चौथ और संकष्टी व्रत पर सुनाई जाती है; अलग-अलग क्षेत्रों में इसके अलग रूप प्रचलित हैं।\n\n{CAPITULOS}\n\nThe Sakat Chauth vrat katha of the old mother and Lord Ganesha, narrated in Hindi, followed by a calm mantra jaap. Sakat Chauth is on Monday, 25 January 2027.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#SakatChauth #GaneshKatha #Ganesha"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "23_gokarna_katha",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2027-01-31T13:30:00Z",
+ "publicar_texto": "domingo 31 ene 2027, 7:00 pm hora de India",
+ "titulo": "गणेश जी और रावण की कथा | गोकर्ण का आत्मलिंग | Ganesha Ravana Gokarna Katha",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "गणेश जी",
+   "और रावण"
+  ],
+  "gancho": "आत्मलिंग की कथा",
+  "insignia": "कथा",
+  "paleta": "noche",
+  "imagen": "08"
+ },
+ "tags": [
+  "गणेश जी और रावण की कथा",
+  "gokarna katha",
+  "ravana atmalinga story",
+  "गोकर्ण महाबलेश्वर",
+  "ganesha ravana story",
+  "ganesh ji ki katha",
+  "ganesh katha in hindi",
+  "ganesha"
+ ],
+ "fuente": "यह कथा गोकर्ण क्षेत्र की परंपरा और पुराणों में अलग-अलग रूपों में मिलती है।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "गोकर्ण",
+   "texto": "कर्नाटक के समुद्र तट पर गोकर्ण नाम का एक पवित्र तीर्थ है, जहाँ महाबलेश्वर शिव का प्राचीन मंदिर है। इस मंदिर के शिवलिंग के पीछे एक अद्भुत कथा है, जिसमें बाल गणेश की बुद्धि ने सबको बचा लिया।",
+   "prompt_imagen": "An ancient stone temple on the Gokarna sea coast at sunset, waves and palm trees. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "रावण की तपस्या",
+   "texto": "कथा के अनुसार, लंका के राजा रावण ने भगवान शिव की कठोर तपस्या की। प्रसन्न होकर शिव जी ने उसे अपना आत्मलिंग दिया, जिसमें शिव की अपार शक्ति थी। पर एक शर्त थी, यह लिंग जहाँ भी ज़मीन पर रखा जाएगा, वहीं स्थापित हो जाएगा।",
+   "prompt_imagen": "Lord Shiva on Mount Kailash handing a glowing shivalinga to a kneeling king in royal attire. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "देवताओं की चिंता",
+   "texto": "देवता चिंतित हो गए। अगर आत्मलिंग लंका पहुँच गया, तो रावण को हराना असंभव हो जाएगा। देवताओं ने गणेश जी से प्रार्थना की, और गणेश जी ने एक उपाय सोचा।",
+   "prompt_imagen": "The devas praying to Lord Ganesha in a heavenly assembly, Ganesha thoughtful. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "संध्या का समय",
+   "texto": "रावण आत्मलिंग लेकर लंका की ओर चला। जब वह गोकर्ण के पास पहुँचा, तो संध्या का समय होने लगा। कथा में कहा जाता है, कि भगवान विष्णु ने सूर्य को ढककर संध्या जैसा समय कर दिया। रावण नियम से संध्या वंदन करता था, पर आत्मलिंग को ज़मीन पर नहीं रख सकता था।",
+   "prompt_imagen": "A king carrying a glowing shivalinga walking along a coast at dusk, sky glowing orange. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "ग्वाला बालक",
+   "texto": "तभी वहाँ एक छोटा सा ग्वाला बालक दिखाई दिया। वह बालक स्वयं गणेश जी थे। रावण ने कहा, बालक, जब तक मैं संध्या करूँ, यह लिंग पकड़े रहो, इसे ज़मीन पर मत रखना। बालक ने कहा, ठीक है, पर भारी लगा, तो मैं तीन बार आपको पुकारूँगा।",
+   "prompt_imagen": "A small cowherd boy with a gentle divine glow standing on the beach, cows nearby. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "तीन पुकार",
+   "texto": "रावण संध्या करने लगा। बालक ने एक बार पुकारा, दूसरी बार पुकारा, तीसरी बार पुकारा। रावण के लौटने से पहले ही, बालक ने आत्मलिंग ज़मीन पर रख दिया, और वह लिंग वहीं स्थापित हो गया।",
+   "prompt_imagen": "The cowherd boy placing the glowing shivalinga on the sand, divine light rising from it. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "महाबलेश्वर",
+   "texto": "रावण लौटा, और उसने पूरी शक्ति से लिंग को उठाने की कोशिश की, पर वह हिला तक नहीं। कथा कहती है, खींचने से उसका आकार गाय के कान जैसा हो गया, इसीलिए इस स्थान का नाम गोकर्ण पड़ा, और शिव यहाँ महाबलेश्वर कहलाए।",
+   "prompt_imagen": "The firmly established shivalinga glowing in a coastal shrine, devotees bowing. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "कथा की सीख",
+   "texto": "इस कथा की सीख यह है, कि बुद्धि बल से बड़ी है। और गोकर्ण में आज भी परंपरा है, कि महाबलेश्वर के दर्शन से पहले, महा गणपति के दर्शन किए जाते हैं। जय श्री गणेश।",
+   "prompt_imagen": "Devotees visiting a Ganapati shrine at Gokarna, bells and flowers, morning light. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 9,
+   "tipo": "cancion",
+   "capitulo": "मंत्र जाप",
+   "minutos": 5,
+   "seg_estrofa": 20,
+   "titulo_pantalla": {
+    "lineas": [
+     "ॐ गं गणपतये नमः"
+    ],
+    "sub": "कथा के बाद शांत मंत्र जाप"
+   },
+   "letras": [
+    {
+     "deva": "ॐ गं गणपतये नमः",
+     "translit": "Om Gam Ganapataye Namah",
+     "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन"
+    },
+    {
+     "deva": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+     "translit": "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+     "sig": "हे वक्रतुंड महाकाय प्रभु, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें"
+    }
+   ]
+  }
+ ],
+ "descripcion": "रावण को शिव जी का आत्मलिंग मिला, और देवता चिंतित हो गए। तब एक ग्वाला बालक बनकर गणेश जी ने क्या किया? गोकर्ण महाबलेश्वर की प्रसिद्ध कथा। कथा के अंत में शांत मंत्र जाप।\n\nध्यान दें: यह कथा गोकर्ण क्षेत्र की परंपरा और पुराणों में अलग-अलग रूपों में मिलती है।\n\n{CAPITULOS}\n\nThe story of Lord Ganesha, Ravana and the Atmalinga at Gokarna, narrated in Hindi, followed by a calm mantra jaap.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#GaneshKatha #Gokarna #Ganesha"
+}

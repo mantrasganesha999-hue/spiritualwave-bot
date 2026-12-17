@@ -1,0 +1,107 @@
+{
+ "id": "18_mahabharata_lekhan",
+ "formato": "katha",
+ "idioma": "hi",
+ "publicar": "2026-12-30T13:30:00Z",
+ "publicar_texto": "miercoles 30 dic 2026, 7:00 pm hora de India",
+ "titulo": "गणेश जी ने महाभारत कैसे लिखी? | व्यास जी की शर्त | Ganesha Writes the Mahabharata",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "katha",
+  "lineas": [
+   "महाभारत के",
+   "लेखक गणेश"
+  ],
+  "gancho": "व्यास जी की शर्त",
+  "insignia": "कथा",
+  "paleta": "fuego",
+  "imagen": "02"
+ },
+ "tags": [
+  "गणेश जी ने महाभारत लिखी",
+  "ganesha writes mahabharata",
+  "vyas ganesh katha",
+  "महाभारत लेखन कथा",
+  "ekdant katha",
+  "ganesh ji ki katha",
+  "ganesh katha in hindi",
+  "ganesha"
+ ],
+ "fuente": "यह कथा महाभारत की प्रचलित परंपरा से जुड़ी है; दाँत से लिखने वाला प्रसंग लोक परंपरा में प्रसिद्ध है और अलग-अलग रूपों में सुनाया जाता है।",
+ "escenas": [
+  {
+   "n": 1,
+   "capitulo": "महाभारत का संकल्प",
+   "texto": "महर्षि वेदव्यास के मन में एक विशाल कथा थी। कुरुवंश की कथा, धर्म और अधर्म की कथा, जिसे आज हम महाभारत कहते हैं। पर इतनी बड़ी कथा को लिखे कौन? व्यास जी बोलते जाएँ, और कोई उतनी ही तेज़ी से लिखता जाए, ऐसा लेखक मिलना कठिन था।",
+   "prompt_imagen": "Sage Vyasa seated in deep thought in a forest hermitage, palm-leaf manuscripts around him. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 2,
+   "capitulo": "ब्रह्मा जी की सलाह",
+   "texto": "कथा के अनुसार, व्यास जी ने ब्रह्मा जी का ध्यान किया। ब्रह्मा जी ने कहा, इस महान ग्रंथ को लिखने का काम, केवल बुद्धि के देवता गणेश जी ही कर सकते हैं। आप उन्हीं से प्रार्थना कीजिए।",
+   "prompt_imagen": "Lord Brahma appearing in divine light before sage Vyasa, blessing him. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 3,
+   "capitulo": "गणेश जी की शर्त",
+   "texto": "व्यास जी ने गणेश जी का स्मरण किया, और वे प्रकट हुए। गणेश जी लिखने को तैयार हो गए, पर उन्होंने एक शर्त रखी। उन्होंने कहा, मेरी लेखनी एक बार चल पड़ी, तो रुकनी नहीं चाहिए। अगर आप बोलते हुए रुके, तो मैं लिखना छोड़ दूँगा।",
+   "prompt_imagen": "Lord Ganesha appearing before sage Vyasa with a writing stylus and palm leaves, calm and wise. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 4,
+   "capitulo": "व्यास जी की शर्त",
+   "texto": "व्यास जी मुस्कुराए, और उन्होंने भी एक शर्त रखी। उन्होंने कहा, आप हर श्लोक का अर्थ पूरी तरह समझकर ही लिखेंगे। गणेश जी ने यह शर्त मान ली। और इस तरह, संसार के सबसे लंबे काव्यों में से एक का लेखन शुरू हुआ।",
+   "prompt_imagen": "Sage Vyasa smiling and speaking while Lord Ganesha begins writing on palm leaves in a cave. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 5,
+   "capitulo": "कठिन श्लोक",
+   "texto": "व्यास जी तेज़ी से बोलते गए। जब उन्हें आगे सोचने का समय चाहिए होता, तो वे कोई बहुत गहरा और कठिन श्लोक बोल देते। गणेश जी उसका अर्थ समझने के लिए एक पल रुकते, और उसी पल में व्यास जी आगे की कथा सोच लेते।",
+   "prompt_imagen": "Lord Ganesha pausing thoughtfully over a palm leaf manuscript while Vyasa contemplates, oil lamp glowing. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 6,
+   "capitulo": "लेखनी और एकदंत",
+   "texto": "एक लोक कथा के अनुसार, लिखते-लिखते एक समय गणेश जी की लेखनी टूट गई। शर्त थी कि लेखन रुकना नहीं चाहिए। तब गणेश जी ने बिना एक पल गँवाए, अपना एक दाँत तोड़ा, और उसी से लिखना जारी रखा। इसीलिए कई लोग इस कथा से भी उनका एकदंत नाम जोड़ते हैं।",
+   "prompt_imagen": "Lord Ganesha continuing to write the Mahabharata using his own broken tusk as a pen, determined expression. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 7,
+   "capitulo": "महाभारत पूर्ण हुई",
+   "texto": "दिन और रात यह लेखन चलता रहा। न व्यास जी रुके, न गणेश जी की लेखनी। आखिरकार वह महान ग्रंथ पूरा हुआ, जिसमें धर्म की अनगिनत कथाएँ हैं, और भगवद्गीता जैसा अमूल्य ज्ञान भी।",
+   "prompt_imagen": "A completed stack of glowing Mahabharata palm-leaf manuscripts, Ganesha and Vyasa together in serene light. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 8,
+   "capitulo": "कथा की सीख",
+   "texto": "इस कथा की सीख यह है, कि बड़ा काम धैर्य, लगन और समझ से पूरा होता है। गणेश जी ने केवल तेज़ी से नहीं लिखा, हर शब्द को समझकर लिखा। इसीलिए विद्यार्थी और लेखक, हर नई शुरुआत से पहले गणेश जी को याद करते हैं। जय श्री गणेश।",
+   "prompt_imagen": "Lord Ganesha blessing students and writers holding books and pens, warm golden light. Traditional Indian devotional painting style, rich warm colors, soft golden divine light, highly detailed, cinematic composition, 16:9, no text, no letters, no watermark"
+  },
+  {
+   "n": 9,
+   "tipo": "cancion",
+   "capitulo": "मंत्र जाप",
+   "minutos": 5,
+   "seg_estrofa": 20,
+   "titulo_pantalla": {
+    "lineas": [
+     "ॐ एकदन्ताय विद्महे"
+    ],
+    "sub": "कथा के बाद शांत मंत्र जाप"
+   },
+   "letras": [
+    {
+     "deva": "ॐ एकदन्ताय विद्महे\nवक्रतुण्डाय धीमहि\nतन्नो दन्ती प्रचोदयात्",
+     "translit": "Om Ekadantaya Vidmahe, Vakratundaya Dhimahi, Tanno Danti Prachodayat",
+     "sig": "हम एक दाँत वाले को जानें, मुड़ी सूँड वाले का ध्यान करें; वे हमारी बुद्धि को प्रेरित करें"
+    },
+    {
+     "deva": "ॐ गं गणपतये नमः",
+     "translit": "Om Gam Ganapataye Namah",
+     "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन"
+    }
+   ]
+  }
+ ],
+ "descripcion": "महर्षि वेदव्यास को महाभारत लिखने के लिए एक लेखक चाहिए था। गणेश जी ने शर्त रखी, व्यास जी ने भी शर्त रखी, और फिर शुरू हुआ संसार के सबसे बड़े ग्रंथों में से एक का लेखन। कथा के अंत में शांत मंत्र जाप।\n\nध्यान दें: यह कथा महाभारत की प्रचलित परंपरा से जुड़ी है; दाँत से लिखने वाला प्रसंग लोक परंपरा में प्रसिद्ध है और अलग-अलग रूपों में सुनाया जाता है।\n\n{CAPITULOS}\n\nHow Lord Ganesha became the scribe of the Mahabharata for sage Vyasa, a well-known story narrated in Hindi, followed by a calm mantra jaap.\n\nकथन की आवाज़ और संगीत AI टूल की मदद से बनाए गए हैं। Narration voice and music were made with the help of AI tools.\n\n#GaneshKatha #Mahabharata #Ganesha"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "24_ganesh_jayanti",
+ "formato": "chaturthi",
+ "idioma": "hi",
+ "publicar": "2027-02-07T13:30:00Z",
+ "publicar_texto": "domingo 7 feb 2027, 7:00 pm hora de India",
+ "titulo": "गणेश जयंती 10 फ़रवरी 2027 | पूजा मुहूर्त और विधि | Ganesh Jayanti 2027",
+ "categoria": "27",
+ "miniatura": {
+  "formato": "chaturthi",
+  "lineas": [
+   "गणेश",
+   "जयंती"
+  ],
+  "gancho": "पूजा मुहूर्त + विधि",
+  "insignia": "उत्सव",
+  "paleta": "fuego",
+  "imagen": "01",
+  "fecha": "10 फ़रवरी"
+ },
+ "tags": [
+  "गणेश जयंती 2027",
+  "ganesh jayanti 2027",
+  "maghi ganesh jayanti",
+  "tilkund chaturthi",
+  "माघी गणेश जयंती",
+  "ganesh jayanti puja vidhi",
+  "ganesh jayanti muhurat",
+  "ganesha"
+ ],
+ "escenas": [
+  {
+   "n": 1,
+   "tipo": "tarjeta",
+   "capitulo": "तिथि और मुहूर्त",
+   "segundos": 18,
+   "titulo_tarjeta": "गणेश जयंती · माघ शुक्ल चतुर्थी",
+   "filas": [
+    [
+     "दिन",
+     "बुधवार, 10 फ़रवरी 2027"
+    ],
+    [
+     "चतुर्थी आरंभ",
+     "10 फ़रवरी, रात 2:19"
+    ],
+    [
+     "चतुर्थी समाप्त",
+     "11 फ़रवरी, रात 3:04"
+    ],
+    [
+     "पूजा मुहूर्त",
+     "सुबह 11:29 से दोपहर 1:42"
+    ]
+   ],
+   "pie": "स्रोत: द्रिक पंचांग, नई दिल्ली। अपने शहर का समय स्थानीय पंचांग में देखें।"
+  },
+  {
+   "n": 2,
+   "tipo": "tarjeta",
+   "capitulo": "गणेश जयंती क्या है",
+   "segundos": 16,
+   "titulo_tarjeta": "गणेश जयंती",
+   "filas": [
+    [
+     "मान्यता",
+     "माघ मास में गणेश जी का जन्मोत्सव"
+    ],
+    [
+     "अन्य नाम",
+     "माघी गणेश जयंती, तिलकुंड चतुर्थी"
+    ],
+    [
+     "परंपरा",
+     "महाराष्ट्र और कोंकण में विशेष"
+    ],
+    [
+     "भोग",
+     "तिल के लड्डू और मोदक"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "tipo": "tarjeta",
+   "capitulo": "पूजा की तैयारी",
+   "segundos": 16,
+   "titulo_tarjeta": "पूजा की तैयारी",
+   "filas": [
+    [
+     "1",
+     "स्नान, साफ़ कपड़े, संकल्प"
+    ],
+    [
+     "2",
+     "चौकी पर गणेश जी की मूर्ति या चित्र"
+    ],
+    [
+     "3",
+     "दूर्वा, लाल फूल, रोली, अक्षत"
+    ],
+    [
+     "4",
+     "दीपक, तिल के लड्डू या मोदक"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "tipo": "tarjeta",
+   "capitulo": "पूजा विधि",
+   "segundos": 16,
+   "titulo_tarjeta": "पूजा विधि",
+   "filas": [
+    [
+     "1",
+     "मुहूर्त में गणेश जी का ध्यान"
+    ],
+    [
+     "2",
+     "दूर्वा और फूल अर्पित करें"
+    ],
+    [
+     "3",
+     "मंत्र जाप: ॐ गं गणपतये नमः"
+    ],
+    [
+     "4",
+     "आरती और प्रसाद वितरण"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "tipo": "tarjeta",
+   "capitulo": "ध्यान रखें",
+   "segundos": 16,
+   "titulo_tarjeta": "ध्यान रखें",
+   "filas": [
+    [
+     "चंद्र दर्शन",
+     "सुबह 8:54 से रात 9:28 तक न देखें"
+    ],
+    [
+     "व्रत",
+     "अपनी क्षमता के अनुसार"
+    ],
+    [
+     "स्वास्थ्य",
+     "बुज़ुर्ग, गर्भवती, बीमार: डॉक्टर की सलाह"
+    ]
+   ],
+   "pie": "चंद्र दर्शन का समय: नई दिल्ली (द्रिक पंचांग)।"
+  },
+  {
+   "n": 6,
+   "tipo": "cancion",
+   "capitulo": "मंत्र जाप",
+   "minutos": 10,
+   "seg_estrofa": 20,
+   "titulo_pantalla": {
+    "lineas": [
+     "ॐ गं गणपतये नमः"
+    ],
+    "sub": "गणेश जयंती पर मंत्र जाप"
+   },
+   "letras": [
+    {
+     "deva": "ॐ गं गणपतये नमः",
+     "translit": "Om Gam Ganapataye Namah",
+     "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन"
+    },
+    {
+     "deva": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा",
+     "translit": "Vakratunda Mahakaya Suryakoti Samaprabha, Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+     "sig": "हे वक्रतुंड महाकाय प्रभु, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें"
+    },
+    {
+     "deva": "ॐ एकदन्ताय विद्महे\nवक्रतुण्डाय धीमहि\nतन्नो दन्ती प्रचोदयात्",
+     "translit": "Om Ekadantaya Vidmahe, Vakratundaya Dhimahi, Tanno Danti Prachodayat",
+     "sig": "हम एक दाँत वाले को जानें, मुड़ी सूँड वाले का ध्यान करें; वे हमारी बुद्धि को प्रेरित करें"
+    }
+   ]
+  }
+ ],
+ "descripcion": "गणेश जयंती (माघ शुक्ल चतुर्थी), बुधवार 10 फ़रवरी 2027: तिथि, पूजा मुहूर्त, पूजा विधि, और फिर शांत मंत्र जाप।\n\n• चतुर्थी आरंभ: 10 फ़रवरी, रात 2:19\n• चतुर्थी समाप्त: 11 फ़रवरी, रात 3:04\n• मध्याह्न पूजा मुहूर्त: सुबह 11:29 से दोपहर 1:42\n• चंद्र दर्शन न करें: सुबह 8:54 से रात 9:28\nस्रोत: द्रिक पंचांग (नई दिल्ली)। अपने शहर का समय स्थानीय पंचांग में देखें।\n\nGanesh Jayanti (Maghi Ganesh Jayanti, Tilkund Chaturthi) on Wednesday, 10 February 2027: tithi, madhyahna puja muhurat (New Delhi), puja steps, then a calm mantra jaap.\n\nव्रत अपनी क्षमता के अनुसार रखें; स्वास्थ्य संबंधी स्थिति में डॉक्टर की सलाह लें।\n\n{CAPITULOS}\n\nसंगीत और गायन AI टूल की मदद से बनाए गए हैं; मंत्र, श्लोक और अर्थ पारंपरिक ग्रंथों पर आधारित हैं। Music and singing were made with the help of AI tools; texts and meanings follow traditional sources.\n\n#GaneshJayanti #Ganesha #MaghiGaneshJayanti"
+}

@@ -546,5 +546,845 @@
    "ganesh janm katha",
    "ganesh ji ki katha"
   ]
+ },
+ {
+  "id": "s29_modak_21",
+  "publicar": "2026-12-31T08:30:00Z",
+  "titulo": "21 मोदक का रहस्य | गणेश जी की कथा",
+  "cabecera": "21 मोदक का रहस्य",
+  "sub": "मोदक की लोक कथा",
+  "deva": "एक मोदक\nऔर इक्कीस डकारें",
+  "translit": "Modak Ki Katha",
+  "sig": "एक मीठे मोदक से कैसे तृप्त हुए गणेश जी? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 0,
+  "inicio": 15,
+  "video_largo": "14_modak_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जी को इक्कीस मोदक क्यों चढ़ाते हैं — माता अनसूया की लोक कथा।",
+  "tags": [
+   "modak katha",
+   "21 modak ganesh"
+  ]
+ },
+ {
+  "id": "s30_nayasaal_vakratunda",
+  "publicar": "2027-01-01T08:30:00Z",
+  "titulo": "नए साल की शुरुआत गणेश मंत्र से | वक्रतुण्ड महाकाय",
+  "cabecera": "नए साल की शुभ शुरुआत",
+  "sub": "वक्रतुण्ड महाकाय · अर्थ सहित",
+  "deva": "वक्रतुण्ड महाकाय\nसूर्यकोटि समप्रभ",
+  "translit": "Vakratunda Mahakaya Suryakoti Samaprabha",
+  "sig": "हे घुमावदार सूँड और विशाल शरीर वाले, करोड़ों सूर्यों के समान तेज वाले प्रभु",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 5,
+  "inicio": 30,
+  "video_largo": "02_vakratunda",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "नए साल की शुरुआत वक्रतुण्ड महाकाय श्लोक से, अर्थ सहित।",
+  "tags": [
+   "vakratunda mahakaya",
+   "new year ganesh mantra"
+  ]
+ },
+ {
+  "id": "s31_vyas_shart",
+  "publicar": "2027-01-02T08:30:00Z",
+  "titulo": "गणेश जी ने महाभारत लिखी | व्यास जी की शर्त",
+  "cabecera": "महाभारत के लेखक",
+  "sub": "गणेश जी और वेदव्यास",
+  "deva": "लेखनी रुकनी नहीं चाहिए\nयही थी गणेश जी की शर्त",
+  "translit": "Ganesha Writes the Mahabharata",
+  "sig": "और व्यास जी ने क्या शर्त रखी? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 10,
+  "inicio": 45,
+  "video_largo": "18_mahabharata_lekhan",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "वेदव्यास बोलते गए, गणेश जी लिखते गए — महाभारत लेखन की कथा।",
+  "tags": [
+   "ganesha mahabharata",
+   "vyas ganesh katha"
+  ]
+ },
+ {
+  "id": "s32_kartikeya_mor",
+  "publicar": "2027-01-03T08:30:00Z",
+  "titulo": "मोर पर कार्तिकेय, मूषक पर गणेश | परिक्रमा की कथा",
+  "cabecera": "संसार की परिक्रमा",
+  "sub": "गणेश और कार्तिकेय",
+  "deva": "कार्तिकेय मोर पर उड़े\nगणेश जी ने क्या किया?",
+  "translit": "Ganesh Kartikeya Katha",
+  "sig": "ज्ञान के फल की प्रसिद्ध कथा — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 3,
+  "inicio": 60,
+  "video_largo": "15_kartikeya_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश और कार्तिकेय की परिक्रमा की कथा।",
+  "tags": [
+   "ganesh kartikeya story",
+   "parikrama katha"
+  ]
+ },
+ {
+  "id": "s33_mushak_kraunch",
+  "publicar": "2027-01-04T08:30:00Z",
+  "titulo": "गणेश जी का वाहन मूषक कैसे बना? | मूषक की कथा",
+  "cabecera": "मूषक की कथा",
+  "sub": "गणेश पुराण की परंपरा",
+  "deva": "एक गंधर्व, एक श्राप\nऔर पहाड़ जैसा मूषक",
+  "translit": "Ganesha Mushak Vahan Katha",
+  "sig": "गणेश जी का वाहन कैसे बना मूषक? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 8,
+  "inicio": 20,
+  "video_largo": "19_mushak_vahan",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गंधर्व क्रौंच और गणेश जी के वाहन मूषक की कथा।",
+  "tags": [
+   "ganesh mushak katha",
+   "mushak vahan story"
+  ]
+ },
+ {
+  "id": "s34_om_gam_jaap",
+  "publicar": "2027-01-05T08:30:00Z",
+  "titulo": "ॐ गं गणपतये नमः | शांत जाप",
+  "cabecera": "ॐ गं गणपतये नमः",
+  "sub": "पूरा 1 घंटा जाप चैनल पर",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "Om Gam Ganapataye Namah",
+  "sig": "ॐ, गणों के स्वामी गणपति को मेरा नमन",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 1,
+  "inicio": 40,
+  "video_largo": "10_om_gan_1hora",
+  "final": "1 घंटा जाप · SpiritualWave चैनल पर",
+  "descripcion": "ॐ गं गणपतये नमः — शांत जाप।",
+  "tags": [
+   "om gam ganapataye namah",
+   "ganesh mantra jaap"
+  ]
+ },
+ {
+  "id": "s35_ekdant_lekhni",
+  "publicar": "2027-01-06T08:30:00Z",
+  "titulo": "जब गणेश जी की लेखनी टूट गई | एकदंत की लोक कथा",
+  "cabecera": "जब लेखनी टूट गई",
+  "sub": "महाभारत लेखन की कथा",
+  "deva": "लेखन रुकना नहीं था\nतो गणेश जी ने क्या किया?",
+  "translit": "Ekadanta Katha",
+  "sig": "एक लोक कथा, एकदंत नाम से जुड़ी — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 6,
+  "inicio": 55,
+  "video_largo": "18_mahabharata_lekhan",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "महाभारत लिखते समय गणेश जी की लेखनी टूटी — एकदंत की लोक कथा।",
+  "tags": [
+   "ekdant katha",
+   "ganesha broken tusk"
+  ]
+ },
+ {
+  "id": "s36_sukhkarta_c",
+  "publicar": "2027-01-07T08:30:00Z",
+  "titulo": "लंबोदर पीतांबर | सुखकर्ता आरती का अर्थ",
+  "cabecera": "सुखकर्ता दुःखहर्ता",
+  "sub": "मराठी आरती · हिंदी अर्थ",
+  "deva": "लंबोदर पीतांबर\nफणिवरबंधना",
+  "translit": "Lambodar Pitambar Phanivarbandhana",
+  "sig": "बड़े पेट वाले, पीले वस्त्र वाले, नाग की कमरबंद वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 11,
+  "inicio": 15,
+  "video_largo": "08_sukhkarta",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "सुखकर्ता दुःखहर्ता आरती की पंक्ति, हिंदी अर्थ के साथ।",
+  "tags": [
+   "sukhkarta dukhharta",
+   "ganpati aarti meaning"
+  ]
+ },
+ {
+  "id": "s37_chandra_shraap",
+  "publicar": "2027-01-08T08:30:00Z",
+  "titulo": "गणेश चतुर्थी पर चाँद क्यों नहीं देखते? | चंद्रमा की कथा",
+  "cabecera": "चाँद क्यों नहीं देखते?",
+  "sub": "चंद्रमा को श्राप की कथा",
+  "deva": "चंद्रमा हँसा\nऔर मिला श्राप",
+  "translit": "Ganesh Aur Chandrama Katha",
+  "sig": "चतुर्थी पर चंद्र दर्शन की मनाही क्यों? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 4,
+  "inicio": 30,
+  "video_largo": "06_chandra_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जी और चंद्रमा के श्राप की कथा।",
+  "tags": [
+   "ganesh chandrama katha",
+   "chaturthi moon story"
+  ]
+ },
+ {
+  "id": "s38_vinayaka_11jan",
+  "publicar": "2027-01-09T08:30:00Z",
+  "titulo": "विनायक चतुर्थी 11 जनवरी 2027 | पूजा विधि",
+  "cabecera": "विनायक चतुर्थी",
+  "sub": "सोमवार, 11 जनवरी 2027",
+  "deva": "पौष शुक्ल चतुर्थी\nदोपहर के समय पूजा",
+  "translit": "Vinayaka Chaturthi January 2027",
+  "sig": "तैयारी, पूजा विधि और मंत्र — पूरा वीडियो चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 9,
+  "inicio": 45,
+  "video_largo": "16_vinayaka_ene",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "विनायक चतुर्थी, सोमवार 11 जनवरी 2027 (द्रिक पंचांग)।",
+  "tags": [
+   "vinayaka chaturthi january 2027",
+   "विनायक चतुर्थी"
+  ]
+ },
+ {
+  "id": "s39_vinayaka_kal",
+  "publicar": "2027-01-10T08:30:00Z",
+  "titulo": "कल है विनायक चतुर्थी | पूजा की तैयारी",
+  "cabecera": "कल विनायक चतुर्थी",
+  "sub": "पूजा की तैयारी आज करें",
+  "deva": "दूर्वा, लाल फूल\nमोदक या लड्डू का भोग",
+  "translit": "Vinayaka Chaturthi Puja",
+  "sig": "पूजा की पूरी तैयारी और विधि चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 2,
+  "inicio": 60,
+  "video_largo": "16_vinayaka_ene",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "कल (11 जनवरी 2027) विनायक चतुर्थी — पूजा की तैयारी।",
+  "tags": [
+   "vinayaka chaturthi puja",
+   "ganesh puja samagri"
+  ]
+ },
+ {
+  "id": "s40_vinayaka_aaj",
+  "publicar": "2027-01-11T08:30:00Z",
+  "titulo": "आज विनायक चतुर्थी | ॐ गं गणपतये नमः",
+  "cabecera": "आज विनायक चतुर्थी",
+  "sub": "दोपहर के समय गणेश पूजा",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "Om Gam Ganapataye Namah",
+  "sig": "आज दोपहर गणेश पूजा में इस मंत्र का जाप करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 7,
+  "inicio": 20,
+  "video_largo": "16_vinayaka_ene",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "आज विनायक चतुर्थी (11 जनवरी 2027)।",
+  "tags": [
+   "vinayaka chaturthi today",
+   "ganesh mantra"
+  ]
+ },
+ {
+  "id": "s41_mushak_ghamand",
+  "publicar": "2027-01-12T08:30:00Z",
+  "titulo": "घमंडी मूषक और गणेश जी | मूषक की कथा",
+  "cabecera": "घमंड टूटा",
+  "sub": "मूषक वाहन की कथा",
+  "deva": "\"आप मुझसे वर माँग लो\"\nमूषक का घमंड",
+  "translit": "Mushak Ka Ghamand",
+  "sig": "फिर गणेश जी ने क्या माँगा? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 0,
+  "inicio": 40,
+  "video_largo": "19_mushak_vahan",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "घमंडी मूषक कैसे बना गणेश जी का वाहन।",
+  "tags": [
+   "ganesh mushak katha",
+   "ganesh ji ki kahani"
+  ]
+ },
+ {
+  "id": "s42_gayatri_c",
+  "publicar": "2027-01-13T08:30:00Z",
+  "titulo": "तन्नो दन्ती प्रचोदयात् | गणेश गायत्री का अर्थ",
+  "cabecera": "गणेश गायत्री",
+  "sub": "अर्थ सहित",
+  "deva": "तन्नो दन्ती\nप्रचोदयात्",
+  "translit": "Tanno Danti Prachodayat",
+  "sig": "वे गणेश जी हमारी बुद्धि को सही दिशा दें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 5,
+  "inicio": 55,
+  "video_largo": "07_ganesh_gayatri",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "गणेश गायत्री मंत्र की अंतिम पंक्ति का अर्थ।",
+  "tags": [
+   "ganesh gayatri mantra",
+   "tanno danti prachodayat"
+  ]
+ },
+ {
+  "id": "s43_naam_sumukh",
+  "publicar": "2027-01-14T08:30:00Z",
+  "titulo": "गणेश जी के 12 नाम | सुमुख और एकदंत",
+  "cabecera": "गणेश जी के 12 नाम",
+  "sub": "नाम 1 और 2",
+  "deva": "सुमुख · एकदन्त",
+  "translit": "Sumukha · Ekadanta",
+  "sig": "सुंदर मुख वाले · एक दाँत वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 10,
+  "inicio": 15,
+  "video_largo": "20_dwadash_naam",
+  "final": "12 नाम अर्थ सहित · SpiritualWave",
+  "descripcion": "गणेश जी के बारह नाम — सुमुख और एकदंत का अर्थ।",
+  "tags": [
+   "ganesh 12 names",
+   "sumukha ekadanta"
+  ]
+ },
+ {
+  "id": "s44_janm_kaise",
+  "publicar": "2027-01-15T08:30:00Z",
+  "titulo": "गणेश जी का जन्म कैसे हुआ? | शिव पुराण की कथा",
+  "cabecera": "गणेश जी का जन्म",
+  "sub": "शिव पुराण की कथा",
+  "deva": "माता पार्वती ने\nअपने हाथों से रचा",
+  "translit": "Ganesh Ji Ki Janm Katha",
+  "sig": "गणेश जी के जन्म की पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 3,
+  "inicio": 30,
+  "video_largo": "01_janm",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "शिव पुराण में गणेश जी के जन्म की कथा।",
+  "tags": [
+   "ganesh janm katha",
+   "ganesh ji ki katha"
+  ]
+ },
+ {
+  "id": "s45_naam_lambodar",
+  "publicar": "2027-01-16T08:30:00Z",
+  "titulo": "गणेश जी के 12 नाम | लम्बोदर और विकट",
+  "cabecera": "गणेश जी के 12 नाम",
+  "sub": "नाम 5 और 6",
+  "deva": "लम्बोदर · विकट",
+  "translit": "Lambodara · Vikata",
+  "sig": "बड़े उदर वाले · विशाल और अद्भुत रूप वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 8,
+  "inicio": 45,
+  "video_largo": "20_dwadash_naam",
+  "final": "12 नाम अर्थ सहित · SpiritualWave",
+  "descripcion": "गणेश जी के बारह नाम — लम्बोदर और विकट का अर्थ।",
+  "tags": [
+   "ganesh 12 names",
+   "lambodara"
+  ]
+ },
+ {
+  "id": "s46_shukla_c",
+  "publicar": "2027-01-17T08:30:00Z",
+  "titulo": "हर काम से पहले यह श्लोक | शुक्लाम्बरधरं",
+  "cabecera": "हर काम से पहले",
+  "sub": "गणेश ध्यान श्लोक",
+  "deva": "शुक्लाम्बरधरं विष्णुं\nशशिवर्णं चतुर्भुजम्",
+  "translit": "Shuklambaradharam Vishnum Shashivarnam Chaturbhujam",
+  "sig": "सफ़ेद वस्त्र वाले, सर्वव्यापी, चंद्र जैसे उज्ज्वल, चार भुजाओं वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 1,
+  "inicio": 60,
+  "video_largo": "09_shuklambaradharam",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "शुक्लाम्बरधरं विष्णुं — गणेश ध्यान श्लोक, अर्थ सहित।",
+  "tags": [
+   "shuklambaradharam",
+   "ganesha shloka"
+  ]
+ },
+ {
+  "id": "s47_tulsi_kyon",
+  "publicar": "2027-01-18T08:30:00Z",
+  "titulo": "गणेश जी को तुलसी क्यों नहीं चढ़ाते? | कथा",
+  "cabecera": "तुलसी क्यों नहीं?",
+  "sub": "गणेश पूजा का नियम",
+  "deva": "गंगा का किनारा\nऔर दो श्राप",
+  "translit": "Ganesha Tulsi Katha",
+  "sig": "गणेश पूजा में तुलसी क्यों वर्जित? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 6,
+  "inicio": 20,
+  "video_largo": "21_tulsi_ganesh",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जी और तुलसी की कथा।",
+  "tags": [
+   "ganesh tulsi katha",
+   "ganesh puja niyam"
+  ]
+ },
+ {
+  "id": "s48_naam_bhalchandra",
+  "publicar": "2027-01-19T08:30:00Z",
+  "titulo": "गणेश जी के 12 नाम | भालचन्द्र और गजानन",
+  "cabecera": "गणेश जी के 12 नाम",
+  "sub": "नाम 11 और 12",
+  "deva": "भालचन्द्र · गजानन",
+  "translit": "Bhalachandra · Gajanana",
+  "sig": "मस्तक पर चंद्रमा वाले · हाथी के मुख वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 11,
+  "inicio": 40,
+  "video_largo": "20_dwadash_naam",
+  "final": "12 नाम अर्थ सहित · SpiritualWave",
+  "descripcion": "गणेश जी के बारह नाम — भालचंद्र और गजानन का अर्थ।",
+  "tags": [
+   "ganesh 12 names",
+   "gajanana"
+  ]
+ },
+ {
+  "id": "s49_durva",
+  "publicar": "2027-01-20T08:30:00Z",
+  "titulo": "गणेश जी को दूर्वा क्यों प्रिय है? | 21 दूर्वा",
+  "cabecera": "दूर्वा का महत्व",
+  "sub": "गणेश पूजा",
+  "deva": "इक्कीस दूर्वा\nलाल फूल और मोदक",
+  "translit": "Durva For Ganesha",
+  "sig": "गणेश पूजा में क्या चढ़ाएँ, क्या नहीं — कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 4,
+  "inicio": 55,
+  "video_largo": "21_tulsi_ganesh",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश पूजा में दूर्वा का महत्व।",
+  "tags": [
+   "durva ganesh puja",
+   "ganesh puja samagri"
+  ]
+ },
+ {
+  "id": "s50_kubera_b",
+  "publicar": "2027-01-21T08:30:00Z",
+  "titulo": "कुबेर का भोज और बाल गणेश | लोक कथा",
+  "cabecera": "कुबेर का भोज",
+  "sub": "गणेश जी की लोक कथा",
+  "deva": "पूरा भंडार खाली\nफिर भी भूख बाकी",
+  "translit": "Ganesh Ji Aur Kuber",
+  "sig": "एक मुट्ठी चावल से कैसे मिटी भूख? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 9,
+  "inicio": 15,
+  "video_largo": "13_kubera_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "कुबेर का घमंड और गणेश जी की भूख — लोक कथा।",
+  "tags": [
+   "ganesh kuber katha",
+   "ganesh ji ki kahani"
+  ]
+ },
+ {
+  "id": "s51_jai_ganesh_c",
+  "publicar": "2027-01-22T08:30:00Z",
+  "titulo": "एक दन्त दयावन्त | जय गणेश देवा आरती का अर्थ",
+  "cabecera": "जय गणेश देवा",
+  "sub": "आरती · अर्थ सहित",
+  "deva": "एक दन्त दयावन्त\nचार भुजा धारी",
+  "translit": "Ek Dant Dayavant Char Bhuja Dhari",
+  "sig": "एक दाँत वाले, दयालु, चार भुजाओं वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 2,
+  "inicio": 30,
+  "video_largo": "03_jai_ganesh_deva",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "जय गणेश देवा आरती की पंक्ति, अर्थ सहित।",
+  "tags": [
+   "jai ganesh deva aarti",
+   "ganesh aarti meaning"
+  ]
+ },
+ {
+  "id": "s52_sakat_25jan",
+  "publicar": "2027-01-23T08:30:00Z",
+  "titulo": "सकट चौथ 25 जनवरी 2027 | चंद्रोदय का समय",
+  "cabecera": "सकट चौथ",
+  "sub": "सोमवार, 25 जनवरी 2027",
+  "deva": "चंद्रोदय: रात लगभग 9:16\n(दिल्ली)",
+  "translit": "Sakat Chauth 2027 Moonrise",
+  "sig": "अपने शहर का समय पंचांग में देखें, पूजा विधि चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 7,
+  "inicio": 45,
+  "video_largo": "17_sakat_chauth",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "सकट चौथ, सोमवार 25 जनवरी 2027 — चंद्रोदय रात लगभग 9:16 (दिल्ली, द्रिक पंचांग)।",
+  "tags": [
+   "sakat chauth 2027",
+   "sakat chauth moonrise time"
+  ]
+ },
+ {
+  "id": "s53_sakat_kal",
+  "publicar": "2027-01-24T08:30:00Z",
+  "titulo": "कल है सकट चौथ | तिल और गुड़ का भोग",
+  "cabecera": "कल सकट चौथ",
+  "sub": "तिलकुट की तैयारी",
+  "deva": "तिल और गुड़\nचंद्रमा को अर्घ्य",
+  "translit": "Sakat Chauth Tilkut",
+  "sig": "पूजा विधि और चंद्र अर्घ्य — पूरा वीडियो चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 0,
+  "inicio": 60,
+  "video_largo": "17_sakat_chauth",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "कल (25 जनवरी 2027) सकट चौथ — तिलकुट और पूजा की तैयारी।",
+  "tags": [
+   "sakat chauth puja",
+   "tilkut chauth"
+  ]
+ },
+ {
+  "id": "s54_sakat_aaj",
+  "publicar": "2027-01-25T08:30:00Z",
+  "titulo": "आज सकट चौथ | व्रत की कथा",
+  "cabecera": "आज सकट चौथ",
+  "sub": "व्रत की कथा",
+  "deva": "बुढ़िया माई\nऔर गणेश जी का वरदान",
+  "translit": "Sakat Chauth Vrat Katha",
+  "sig": "व्रत में सुनी जाने वाली पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 5,
+  "inicio": 20,
+  "video_largo": "22_sakat_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "आज सकट चौथ (25 जनवरी 2027) — बुढ़िया माई और गणेश जी की कथा।",
+  "tags": [
+   "sakat chauth katha",
+   "sakat chauth vrat katha"
+  ]
+ },
+ {
+  "id": "s55_ek_vardaan",
+  "publicar": "2027-01-26T08:30:00Z",
+  "titulo": "एक वरदान में सब कुछ | बुढ़िया माई की कथा",
+  "cabecera": "एक वरदान, सब कुछ",
+  "sub": "सकट चौथ की लोक कथा",
+  "deva": "पोते को सोने के कटोरे में\nदूध पीते देखूँ",
+  "translit": "Budhiya Mai Ki Katha",
+  "sig": "एक ही वर में आँखें, पोता और धन — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 10,
+  "inicio": 40,
+  "video_largo": "22_sakat_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "बुढ़िया माई ने एक वरदान में सब कुछ कैसे माँगा।",
+  "tags": [
+   "budhiya mai katha",
+   "ganesh ji ki kahani"
+  ]
+ },
+ {
+  "id": "s56_naam_vighnanash",
+  "publicar": "2027-01-27T08:30:00Z",
+  "titulo": "गणेश जी के 12 नाम | विघ्ननाश और विनायक",
+  "cabecera": "गणेश जी के 12 नाम",
+  "sub": "नाम 7 और 8",
+  "deva": "विघ्ननाश · विनायक",
+  "translit": "Vighnanasha · Vinayaka",
+  "sig": "विघ्नों का नाश करने वाले · सबके नायक",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 3,
+  "inicio": 55,
+  "video_largo": "20_dwadash_naam",
+  "final": "12 नाम अर्थ सहित · SpiritualWave",
+  "descripcion": "गणेश जी के बारह नाम — विघ्ननाश और विनायक का अर्थ।",
+  "tags": [
+   "ganesh 12 names",
+   "vinayaka"
+  ]
+ },
+ {
+  "id": "s57_vyas_kathin",
+  "publicar": "2027-01-28T08:30:00Z",
+  "titulo": "व्यास जी की चतुराई | महाभारत लेखन",
+  "cabecera": "व्यास जी की चतुराई",
+  "sub": "महाभारत लेखन की कथा",
+  "deva": "हर कठिन श्लोक पर\nगणेश जी एक पल रुकते",
+  "translit": "Vyasa And Ganesha",
+  "sig": "और उसी पल में आगे की कथा बनती — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 8,
+  "inicio": 15,
+  "video_largo": "18_mahabharata_lekhan",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "महाभारत लेखन में व्यास जी के कठिन श्लोकों की कथा।",
+  "tags": [
+   "vyas ganesh katha",
+   "mahabharata lekhan"
+  ]
+ },
+ {
+  "id": "s58_mata_pita",
+  "publicar": "2027-01-29T08:30:00Z",
+  "titulo": "माता-पिता ही संसार | गणेश जी की परिक्रमा",
+  "cabecera": "माता-पिता ही संसार",
+  "sub": "परिक्रमा की कथा",
+  "deva": "गणेश जी ने की\nमाता-पिता की परिक्रमा",
+  "translit": "Ganesha Parikrama Story",
+  "sig": "और फल किसे मिला? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 1,
+  "inicio": 30,
+  "video_largo": "15_kartikeya_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जी ने माता-पिता की परिक्रमा क्यों की।",
+  "tags": [
+   "ganesha parikrama story",
+   "ganesh kartikeya"
+  ]
+ },
+ {
+  "id": "s59_om_gam_d",
+  "publicar": "2027-01-30T08:30:00Z",
+  "titulo": "ॐ गं गणपतये नमः का अर्थ | बीज मंत्र",
+  "cabecera": "बीज मंत्र का अर्थ",
+  "sub": "ॐ गं गणपतये नमः",
+  "deva": "ॐ · गं · गणपतये · नमः",
+  "translit": "Om · Gam · Ganapataye · Namah",
+  "sig": "पवित्र ध्वनि · बीज मंत्र · गणपति के लिए · नमन",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 6,
+  "inicio": 45,
+  "video_largo": "05_om_gam",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "ॐ गं गणपतये नमः — हर शब्द का अर्थ।",
+  "tags": [
+   "om gam ganapataye namah meaning",
+   "ganesh beej mantra"
+  ]
+ },
+ {
+  "id": "s60_modak_arth",
+  "publicar": "2027-01-31T08:30:00Z",
+  "titulo": "मोदक का अर्थ क्या है? | मोद यानी आनंद",
+  "cabecera": "मोदक का अर्थ",
+  "sub": "मोद यानी आनंद",
+  "deva": "बाहर से साधारण\nभीतर मिठास",
+  "translit": "Meaning Of Modak",
+  "sig": "मोदक शब्द का अर्थ और कथा — पूरा वीडियो चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 11,
+  "inicio": 60,
+  "video_largo": "14_modak_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "मोदक शब्द का अर्थ — मोद यानी आनंद।",
+  "tags": [
+   "modak meaning",
+   "ganesh modak"
+  ]
+ },
+ {
+  "id": "s61_gokarna_gwala",
+  "publicar": "2027-02-01T08:30:00Z",
+  "titulo": "ग्वाला बालक बने गणेश जी | गोकर्ण की कथा",
+  "cabecera": "गोकर्ण की कथा",
+  "sub": "गणेश जी और रावण",
+  "deva": "रावण के हाथ में आत्मलिंग\nऔर एक ग्वाला बालक",
+  "translit": "Ganesha Ravana Gokarna",
+  "sig": "बालक ने लिंग ज़मीन पर क्यों रखा? पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 4,
+  "inicio": 20,
+  "video_largo": "23_gokarna_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जी, रावण और गोकर्ण के आत्मलिंग की कथा।",
+  "tags": [
+   "gokarna katha",
+   "ravana atmalinga"
+  ]
+ },
+ {
+  "id": "s62_naam_dhumraketu",
+  "publicar": "2027-02-02T08:30:00Z",
+  "titulo": "गणेश जी के 12 नाम | धूम्रकेतु और गणाध्यक्ष",
+  "cabecera": "गणेश जी के 12 नाम",
+  "sub": "नाम 9 और 10",
+  "deva": "धूम्रकेतु · गणाध्यक्ष",
+  "translit": "Dhumraketu · Ganadhyaksha",
+  "sig": "धूम्र वर्ण की ध्वजा वाले · गणों के स्वामी",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 9,
+  "inicio": 40,
+  "video_largo": "20_dwadash_naam",
+  "final": "12 नाम अर्थ सहित · SpiritualWave",
+  "descripcion": "गणेश जी के बारह नाम — धूम्रकेतु और गणाध्यक्ष का अर्थ।",
+  "tags": [
+   "ganesh 12 names",
+   "ganadhyaksha"
+  ]
+ },
+ {
+  "id": "s63_teen_pukar",
+  "publicar": "2027-02-03T08:30:00Z",
+  "titulo": "तीन पुकार और आत्मलिंग | गोकर्ण महाबलेश्वर",
+  "cabecera": "तीन पुकार",
+  "sub": "गोकर्ण महाबलेश्वर",
+  "deva": "एक, दो, तीन...\nऔर लिंग वहीं स्थापित",
+  "translit": "Gokarna Mahabaleshwar",
+  "sig": "बुद्धि बल से बड़ी — पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 2,
+  "inicio": 55,
+  "video_largo": "23_gokarna_katha",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "गोकर्ण महाबलेश्वर और गणेश जी की बुद्धि की कथा।",
+  "tags": [
+   "gokarna mahabaleshwar",
+   "ganesh ravana story"
+  ]
+ },
+ {
+  "id": "s64_vakratunda_d",
+  "publicar": "2027-02-04T08:30:00Z",
+  "titulo": "निर्विघ्नं कुरु मे देव | हर काम से पहले",
+  "cabecera": "निर्विघ्नं कुरु मे देव",
+  "sub": "वक्रतुण्ड श्लोक · अर्थ सहित",
+  "deva": "निर्विघ्नं कुरु मे देव\nसर्वकार्येषु सर्वदा",
+  "translit": "Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada",
+  "sig": "हे देव, मेरे सभी कार्यों को सदा विघ्नों से मुक्त करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 7,
+  "inicio": 15,
+  "video_largo": "02_vakratunda",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "वक्रतुण्ड महाकाय श्लोक की दूसरी पंक्ति का अर्थ।",
+  "tags": [
+   "vakratunda mahakaya meaning",
+   "nirvighnam kuru me deva"
+  ]
+ },
+ {
+  "id": "s65_naam_kapil",
+  "publicar": "2027-02-05T08:30:00Z",
+  "titulo": "गणेश जी के 12 नाम | कपिल और गजकर्णक",
+  "cabecera": "गणेश जी के 12 नाम",
+  "sub": "नाम 3 और 4",
+  "deva": "कपिल · गजकर्णक",
+  "translit": "Kapila · Gajakarnaka",
+  "sig": "कपिल वर्ण वाले · हाथी जैसे कानों वाले",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 0,
+  "inicio": 30,
+  "video_largo": "20_dwadash_naam",
+  "final": "12 नाम अर्थ सहित · SpiritualWave",
+  "descripcion": "गणेश जी के बारह नाम — कपिल और गजकर्णक का अर्थ।",
+  "tags": [
+   "ganesh 12 names",
+   "gajakarnaka"
+  ]
+ },
+ {
+  "id": "s66_jayanti_janm",
+  "publicar": "2027-02-06T08:30:00Z",
+  "titulo": "गणेश जयंती आ रही है | गणेश जी के जन्म की कथा",
+  "cabecera": "गणेश जयंती आ रही है",
+  "sub": "10 फ़रवरी 2027",
+  "deva": "माघ शुक्ल चतुर्थी\nगणेश जी का जन्मोत्सव",
+  "translit": "Ganesh Janm Katha",
+  "sig": "गणेश जी के जन्म की पूरी कथा चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 5,
+  "inicio": 45,
+  "video_largo": "01_janm",
+  "final": "पूरी कथा · SpiritualWave चैनल पर",
+  "descripcion": "10 फ़रवरी 2027 को गणेश जयंती — गणेश जी के जन्म की कथा।",
+  "tags": [
+   "ganesh jayanti 2027",
+   "ganesh janm katha"
+  ]
+ },
+ {
+  "id": "s67_gayatri_d",
+  "publicar": "2027-02-07T08:30:00Z",
+  "titulo": "एकदन्ताय विद्महे | गणेश गायत्री मंत्र",
+  "cabecera": "गणेश गायत्री मंत्र",
+  "sub": "अर्थ सहित",
+  "deva": "ॐ एकदन्ताय विद्महे\nवक्रतुण्डाय धीमहि",
+  "translit": "Om Ekadantaya Vidmahe, Vakratundaya Dhimahi",
+  "sig": "हम एक दाँत वाले को जानें, मुड़ी सूँड वाले का ध्यान करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 10,
+  "inicio": 60,
+  "video_largo": "07_ganesh_gayatri",
+  "final": "अर्थ सहित · SpiritualWave चैनल पर",
+  "descripcion": "गणेश गायत्री मंत्र, अर्थ सहित।",
+  "tags": [
+   "ganesh gayatri mantra",
+   "ekadantaya vidmahe"
+  ]
+ },
+ {
+  "id": "s68_jayanti_10feb",
+  "publicar": "2027-02-08T08:30:00Z",
+  "titulo": "गणेश जयंती 10 फ़रवरी 2027 | पूजा मुहूर्त",
+  "cabecera": "गणेश जयंती",
+  "sub": "बुधवार, 10 फ़रवरी 2027",
+  "deva": "पूजा मुहूर्त\nसुबह 11:29 से दोपहर 1:42",
+  "translit": "Ganesh Jayanti 2027 Muhurat",
+  "sig": "नई दिल्ली का समय (द्रिक पंचांग), पूरा वीडियो चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 3,
+  "inicio": 20,
+  "video_largo": "24_ganesh_jayanti",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "गणेश जयंती, बुधवार 10 फ़रवरी 2027 — मध्याह्न पूजा मुहूर्त सुबह 11:29 से दोपहर 1:42 (नई दिल्ली, द्रिक पंचांग)।",
+  "tags": [
+   "ganesh jayanti 2027",
+   "ganesh jayanti muhurat"
+  ]
+ },
+ {
+  "id": "s69_jayanti_kal",
+  "publicar": "2027-02-09T08:30:00Z",
+  "titulo": "कल है गणेश जयंती | तिलकुंड चतुर्थी",
+  "cabecera": "कल गणेश जयंती",
+  "sub": "तिलकुंड चतुर्थी",
+  "deva": "तिल के लड्डू\nऔर मोदक का भोग",
+  "translit": "Tilkund Chaturthi",
+  "sig": "पूजा की तैयारी और विधि — पूरा वीडियो चैनल पर",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 8,
+  "inicio": 40,
+  "video_largo": "24_ganesh_jayanti",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "कल (10 फ़रवरी 2027) गणेश जयंती — तिल के लड्डू और पूजा की तैयारी।",
+  "tags": [
+   "tilkund chaturthi",
+   "ganesh jayanti puja"
+  ]
+ },
+ {
+  "id": "s70_jayanti_aaj",
+  "publicar": "2027-02-10T08:30:00Z",
+  "titulo": "आज गणेश जयंती | ॐ गं गणपतये नमः",
+  "cabecera": "आज गणेश जयंती",
+  "sub": "दोपहर के मुहूर्त में पूजा",
+  "deva": "ॐ गं गणपतये नमः",
+  "translit": "Om Gam Ganapataye Namah",
+  "sig": "आज मध्याह्न पूजा में इस मंत्र का जाप करें",
+  "musica": "assets/music_fondo/*.mp3",
+  "pista": 1,
+  "inicio": 55,
+  "video_largo": "24_ganesh_jayanti",
+  "final": "पूजा विधि · SpiritualWave चैनल पर",
+  "descripcion": "आज गणेश जयंती (10 फ़रवरी 2027)।",
+  "tags": [
+   "ganesh jayanti today",
+   "ganesh mantra"
+  ]
  }
 ]
