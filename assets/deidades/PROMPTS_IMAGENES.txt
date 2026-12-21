@@ -1,0 +1,41 @@
+IMAGENES PARA LOS SHORTS DE LA SERIE 2 (deidad del dia)
+=======================================================
+Genera cada imagen con TU herramienta de IA (ChatGPT, Gemini, Leonardo...) con TU cuenta.
+Formato: VERTICAL 9:16 (1080x1920 o mayor), JPG o PNG. Sin texto, sin letras, sin marcas de agua.
+Guardalas en la carpeta de cada deidad (assets/deidades/shiva/, hanuman/, lakshmi/, krishna/).
+Si una carpeta esta vacia, el bot usa el fondo de diseno propio (simbolo dorado). No uses imagenes bajadas de internet.
+
+Estilo comun (va al final de cada prompt):
+"vertical 9:16 devotional digital painting, rich golden divine light, soft glow, highly detailed, cinematic, serene and respectful expression, centered composition with empty space at top and bottom for text, no text, no letters, no watermark"
+
+--- SHIVA (lunes) -> assets/deidades/shiva/ ---
+1. Lord Shiva meditating in lotus pose on snowy Mount Kailash at dawn, crescent moon on his hair, river Ganga flowing from his locks, + estilo
+2. Close portrait of Lord Shiva with third eye, blue skin, rudraksha beads, calm smile, starry cosmic background, + estilo
+3. A glowing shivalinga with bilva leaves and flowing milk in an ancient stone temple, oil lamps around, + estilo
+4. Lord Shiva and Goddess Parvati seated together on Kailash, Nandi resting nearby, sunrise, + estilo
+5. Lord Shiva's trishul (trident) with damru drum against a dramatic sky with clouds and soft light rays, + estilo
+6. Lord Shiva in serene meditation beside a calm Himalayan lake reflecting the moon, night sky, + estilo
+
+--- HANUMAN (martes) -> assets/deidades/hanuman/ ---
+1. Lord Hanuman kneeling in devotion with folded hands, image of Lord Rama glowing in his heart, + estilo
+2. Lord Hanuman flying across the sky carrying the Sanjeevani mountain, sunset clouds, + estilo
+3. Lord Hanuman seated in meditation chanting, saffron cloth, mace (gada) beside him, temple background, + estilo
+4. Powerful portrait of Lord Hanuman with gentle eyes, golden crown and earrings, saffron sky, + estilo
+5. Lord Hanuman standing on a mountain peak at sunrise holding his gada, wind in the scene, + estilo
+6. Lord Hanuman bowing before Lord Rama and Sita in a royal court, warm light, + estilo
+
+--- LAKSHMI (viernes) -> assets/deidades/lakshmi/ ---
+1. Goddess Lakshmi standing on a pink lotus in a calm pond, golden coins of light falling gently, two white elephants, + estilo
+2. Close portrait of Goddess Lakshmi with gentle smile, red saree with gold border, jewelry, soft bokeh diyas, + estilo
+3. Goddess Lakshmi seated on lotus holding lotuses, blessing hand raised, temple with marigold garlands, + estilo
+4. A decorated home doorway with rangoli and rows of diyas, subtle silhouette of Goddess Lakshmi in golden light, + estilo
+5. Goddess Lakshmi with Lord Vishnu on Sheshnag in a cosmic ocean, serene, + estilo
+6. Golden lotus glowing on water at night with floating diyas, divine sparkle, + estilo
+
+--- KRISHNA (jueves, Gita) -> assets/deidades/krishna/ ---
+1. Lord Krishna giving the Bhagavad Gita teaching to Arjuna on a chariot at Kurukshetra, sunrise, + estilo
+2. Lord Krishna playing the flute under a tree by the Yamuna river, peacock feather on crown, + estilo
+3. Close portrait of Lord Krishna with blue skin, peacock feather, gentle wise smile, + estilo
+4. Lord Krishna's flute and peacock feather resting on an ancient palm-leaf manuscript, oil lamp, + estilo
+5. Lord Krishna showing a glowing cosmic form to Arjuna, stars and galaxies, majestic, + estilo
+6. Lord Krishna and Radha in a moonlit garden of Vrindavan, soft lights, + estilo

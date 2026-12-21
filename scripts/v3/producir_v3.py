@@ -164,6 +164,12 @@ def main():
         except Exception as e:
             traceback.print_exc()
             avisar(f"❌ <b>Short</b>: error: {str(e)[:300]}")
+        try:   # serie 2: 1 Short extra (6:30 am India), cola en contenido/_shorts2
+            import shorts2_v3
+            shorts2_v3.uno(youtube(), avisar)
+        except Exception as e:
+            traceback.print_exc()
+            avisar(f"❌ <b>Short serie 2</b>: error: {str(e)[:300]}")
     cs = candidatos()
     if not cs:
         print("No hay videos pendientes."); return
