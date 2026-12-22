@@ -166,7 +166,8 @@ def main():
             avisar(f"❌ <b>Short</b>: error: {str(e)[:300]}")
         try:   # serie 2: 1 Short extra (6:30 am India), cola en contenido/_shorts2
             import shorts2_v3
-            shorts2_v3.uno(youtube(), avisar)
+            for _ in range(2):   # hasta 2 por ejecucion: la cola se adelanta y un retraso de GitHub no salta dias
+                if not shorts2_v3.uno(youtube(), avisar): break
         except Exception as e:
             traceback.print_exc()
             avisar(f"❌ <b>Short serie 2</b>: error: {str(e)[:300]}")

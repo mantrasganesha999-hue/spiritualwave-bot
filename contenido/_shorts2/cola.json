@@ -1,5 +1,282 @@
 [
  {
+  "deidad": "ganesha",
+  "paleta": "ganesha",
+  "categoria": "27",
+  "hashtags": "#Ganesha #Shorts",
+  "id": "g00_quiz_ekdant",
+  "formato": "quiz",
+  "cabecera": "गणेश क्विज़ · बुधवार",
+  "pregunta": "\"एकदंत\" का अर्थ क्या है?",
+  "opciones": [
+   "एक दाँत वाले",
+   "एक आँख वाले",
+   "एक हाथ वाले"
+  ],
+  "correcta": 0,
+  "dato": [
+   "गणेश जी का एक दाँत टूटा है,",
+   "इसलिए वे एकदंत कहलाते हैं"
+  ],
+  "titulo": "गणेश क्विज़ | \"एकदंत\" का अर्थ क्या है?",
+  "descripcion": "गणेश क्विज़। एकदंत नाम का अर्थ। आपका जवाब सही था? महाभारत लेखन और एकदंत की कथा चैनल पर।",
+  "tags": [
+   "ganesh quiz",
+   "ekdant meaning",
+   "hindu quiz"
+  ],
+  "video_largo": "18_mahabharata_lekhan",
+  "publicar": "2026-12-23T01:00:00Z",
+  "pista": 3,
+  "inicio": 25
+ },
+ {
+  "formato": "sabiduria",
+  "deidad": "krishna",
+  "paleta": "krishna",
+  "cabecera": "गीता का ज्ञान",
+  "categoria": "27",
+  "hashtags": "#BhagavadGita #GitaGyan #Shorts",
+  "id": "gi00_yada_yada",
+  "sub": "अध्याय 4, श्लोक 7",
+  "lineas": [
+   "यदा यदा हि धर्मस्य",
+   "ग्लानिर्भवति भारत"
+  ],
+  "sig": [
+   "जब-जब धर्म की हानि होती है,",
+   "तब-तब मैं धर्म की रक्षा के लिए आता हूँ"
+  ],
+  "leccion": "सीख: अच्छाई कभी हारती नहीं",
+  "titulo": "यदा यदा हि धर्मस्य | गीता 4.7 | अर्थ सहित",
+  "descripcion": "भगवद्गीता, अध्याय 4, श्लोक 7, अर्थ और सीख के साथ।",
+  "tags": [
+   "yada yada hi dharmasya",
+   "bhagavad gita 4.7",
+   "gita gyan"
+  ],
+  "publicar": "2026-12-24T01:00:00Z",
+  "pista": 8,
+  "inicio": 40
+ },
+ {
+  "formato": "deidad",
+  "deidad": "lakshmi",
+  "paleta": "lakshmi",
+  "cabecera": "शुभ शुक्रवार",
+  "sub": "महालक्ष्मी अष्टकम्",
+  "categoria": "10",
+  "hashtags": "#Lakshmi #ShubhShukravar #Shorts",
+  "id": "l00_ashtakam3",
+  "lineas": [
+   "सर्वज्ञे सर्ववरदे",
+   "सर्वदुष्टभयंकरि",
+   "सर्वदुःखहरे देवि",
+   "महालक्ष्मि नमोऽस्तु ते"
+  ],
+  "tam": 78,
+  "sig": [
+   "सब कुछ जानने वाली, सबको वर देने वाली,",
+   "सब दुख हरने वाली महालक्ष्मी, आपको नमन"
+  ],
+  "titulo": "शुभ शुक्रवार | सर्वज्ञे सर्ववरदे | महालक्ष्मी अष्टकम्",
+  "descripcion": "शुभ शुक्रवार। महालक्ष्मी अष्टकम् का श्लोक, अर्थ सहित।",
+  "tags": [
+   "mahalakshmi ashtakam",
+   "sarvagye sarvavarade",
+   "shubh shukravar"
+  ],
+  "publicar": "2026-12-25T01:00:00Z",
+  "pista": 1,
+  "inicio": 55
+ },
+ {
+  "formato": "sabiduria",
+  "deidad": "kabir",
+  "paleta": "kabir",
+  "cabecera": "कबीर के दोहे",
+  "categoria": "27",
+  "hashtags": "#KabirKeDohe #Kabir #Shorts",
+  "id": "k00_sai",
+  "sub": "अर्थ सहित",
+  "lineas": [
+   "साईं इतना दीजिए",
+   "जा में कुटुम समाय",
+   "मैं भी भूखा न रहूँ",
+   "साधु न भूखा जाय"
+  ],
+  "sig": [
+   "हे प्रभु, बस इतना देना कि परिवार पल जाए,",
+   "मैं भी भूखा न रहूँ और द्वार से कोई भूखा न जाए"
+  ],
+  "leccion": "सीख: संतोष ही सबसे बड़ा धन",
+  "titulo": "साईं इतना दीजिए | कबीर का दोहा अर्थ सहित",
+  "descripcion": "संत कबीर का दोहा संतोष पर, अर्थ और सीख के साथ।",
+  "tags": [
+   "kabir ke dohe",
+   "sai itna dijiye",
+   "कबीर दोहा"
+  ],
+  "publicar": "2026-12-26T01:00:00Z",
+  "pista": 6,
+  "inicio": 25
+ },
+ {
+  "formato": "deidad",
+  "deidad": "estudiante",
+  "paleta": "estudiante",
+  "cabecera": "पढ़ाई से पहले",
+  "sub": "हितोपदेश · विद्यार्थियों के लिए",
+  "categoria": "27",
+  "hashtags": "#Students #BoardExam2027 #Shorts",
+  "cierre": "मेहनत + श्रद्धा · ऑल द बेस्ट",
+  "id": "e00_vidya_vinayam",
+  "lineas": [
+   "विद्या ददाति विनयं",
+   "विनयाद् याति पात्रताम्",
+   "पात्रत्वाद् धनमाप्नोति",
+   "धनाद् धर्मं ततः सुखम्"
+  ],
+  "tam": 76,
+  "sig": [
+   "विद्या से विनम्रता, विनम्रता से योग्यता,",
+   "योग्यता से धन, और धर्म से सुख मिलता है"
+  ],
+  "titulo": "विद्या ददाति विनयं | विद्यार्थियों के लिए श्लोक",
+  "descripcion": "हितोपदेश का प्रसिद्ध श्लोक विद्या पर, अर्थ सहित। मेहनत के साथ श्रद्धा।",
+  "tags": [
+   "vidya dadati vinayam",
+   "sanskrit shlok for students",
+   "board exam 2027"
+  ],
+  "publicar": "2026-12-27T01:00:00Z",
+  "pista": 11,
+  "inicio": 40
+ },
+ {
+  "formato": "deidad",
+  "deidad": "shiva",
+  "paleta": "shiva",
+  "cabecera": "शुभ सोमवार",
+  "sub": "शिव पंचाक्षर स्तोत्र",
+  "categoria": "10",
+  "hashtags": "#Shiva #Mahadev #ShubhSomvar #Shorts",
+  "id": "sh00_nagendra",
+  "lineas": [
+   "नागेन्द्रहाराय त्रिलोचनाय",
+   "भस्माङ्गरागाय महेश्वराय",
+   "नित्याय शुद्धाय दिगम्बराय",
+   "तस्मै नकाराय नमः शिवाय"
+  ],
+  "tam": 70,
+  "sig": [
+   "नाग का हार, तीन नेत्र, भस्म लगाए महेश्वर,",
+   "नित्य और शुद्ध शिव को, \"न\" अक्षर रूप में नमन"
+  ],
+  "titulo": "शुभ सोमवार | नागेन्द्रहाराय त्रिलोचनाय | शिव पंचाक्षर स्तोत्र",
+  "descripcion": "शुभ सोमवार। शिव पंचाक्षर स्तोत्र का पहला श्लोक, अर्थ सहित।",
+  "tags": [
+   "shiv panchakshar stotra",
+   "nagendra haraya trilochanaya",
+   "shubh somvar"
+  ],
+  "publicar": "2026-12-28T01:00:00Z",
+  "pista": 4,
+  "inicio": 55
+ },
+ {
+  "formato": "deidad",
+  "deidad": "hanuman",
+  "paleta": "hanuman",
+  "cabecera": "शुभ मंगलवार",
+  "categoria": "10",
+  "hashtags": "#Hanuman #ShubhMangalvar #Shorts",
+  "id": "h00_om_han",
+  "sub": "हनुमान जी का मंत्र",
+  "lineas": [
+   "ॐ हं हनुमते नमः"
+  ],
+  "tam": 104,
+  "sig": [
+   "हनुमान जी को नमन;",
+   "अगले मंगलवार से: हनुमान चालीसा, अर्थ सहित"
+  ],
+  "titulo": "शुभ मंगलवार | ॐ हं हनुमते नमः",
+  "descripcion": "शुभ मंगलवार। हनुमान जी का मंत्र: ॐ हं हनुमते नमः। अगले मंगलवार से हनुमान चालीसा की सीरीज़, अर्थ सहित।",
+  "tags": [
+   "om han hanumate namah",
+   "hanuman mantra",
+   "shubh mangalvar"
+  ],
+  "publicar": "2026-12-29T01:00:00Z",
+  "pista": 9,
+  "inicio": 25
+ },
+ {
+  "deidad": "ganesha",
+  "paleta": "ganesha",
+  "categoria": "27",
+  "hashtags": "#Ganesha #GaneshPuja #Shorts",
+  "id": "g00_lista_bhog",
+  "formato": "lista",
+  "cabecera": "गणेश जी को",
+  "sub": "क्या चढ़ाएँ? 3 प्रिय चीज़ें",
+  "items": [
+   [
+    "दूर्वा घास",
+    "21 दूर्वा चढ़ाने की परंपरा"
+   ],
+   [
+    "लाल फूल",
+    "गुड़हल गणेश जी को प्रिय"
+   ],
+   [
+    "मोदक या लड्डू",
+    "मोदक यानी आनंद का प्रतीक"
+   ]
+  ],
+  "titulo": "गणेश जी को क्या चढ़ाएँ? 3 प्रिय चीज़ें",
+  "descripcion": "गणेश पूजा में दूर्वा, लाल फूल और मोदक। मोदक की कथा चैनल पर।",
+  "tags": [
+   "ganesh ji ko kya chadhaye",
+   "ganesh puja samagri",
+   "ganesh puja vidhi"
+  ],
+  "video_largo": "14_modak_katha",
+  "publicar": "2026-12-30T01:00:00Z",
+  "pista": 2,
+  "inicio": 40
+ },
+ {
+  "formato": "sabiduria",
+  "deidad": "krishna",
+  "paleta": "krishna",
+  "cabecera": "गीता का ज्ञान",
+  "categoria": "27",
+  "hashtags": "#BhagavadGita #GitaGyan #Shorts",
+  "id": "gi00_sarvadharman",
+  "sub": "अध्याय 18, श्लोक 66",
+  "lineas": [
+   "सर्वधर्मान्परित्यज्य",
+   "मामेकं शरणं व्रज"
+  ],
+  "sig": [
+   "सब कुछ छोड़कर मेरी शरण में आओ;",
+   "मैं तुम्हें सब दुखों से मुक्त करूँगा, चिंता मत करो"
+  ],
+  "leccion": "सीख: चिंता छोड़ो, भरोसा रखो",
+  "titulo": "मा शुचः, चिंता मत करो | गीता 18.66 | अर्थ सहित",
+  "descripcion": "भगवद्गीता, अध्याय 18, श्लोक 66, अर्थ और सीख के साथ। साल का आख़िरी दिन, भरोसे के साथ।",
+  "tags": [
+   "bhagavad gita 18.66",
+   "sarva dharman parityajya",
+   "gita gyan"
+  ],
+  "publicar": "2026-12-31T01:00:00Z",
+  "pista": 7,
+  "inicio": 55
+ },
+ {
   "formato": "deidad",
   "deidad": "lakshmi",
   "paleta": "lakshmi",
