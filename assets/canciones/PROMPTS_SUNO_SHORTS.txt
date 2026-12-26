@@ -1,0 +1,31 @@
+CANCIONES CANTADAS PARA LOS SHORTS (Suno, plan PAGO = derechos comerciales)
+==========================================================================
+1) Suno -> Create -> Custom. Pega la LETRA en "Lyrics" y el ESTILO en "Style of Music". Genera.
+2) Descarga las 2 versiones en MP3.
+3) Guardalas en la carpeta de la deidad (C:\SpiritualWave\assets\canciones\<deidad>\) y sube con git (o pasamelas).
+   El bot las usa solas en los Shorts de esa deidad, con cortes al ritmo.
+Regla: la letra es SOLO el mantra tradicional (dominio publico). Nada de letras de canciones famosas.
+
+ESTILOS (elige uno por cancion; varia para que no suenen igual)
+ A) upbeat Indian devotional bhajan, energetic dhol and tabla, harmonium, group chorus chanting, 120 bpm, festive, catchy
+ B) lofi Hindi bhajan, soft female vocal, mellow beats, bansuri flute, gentle rain ambience, 85 bpm, chill devotional
+ C) powerful temple aarti, conch shell and bells, big drums, male chorus, cinematic build, 100 bpm
+
+--- ganesha/ ---
+Letra 1:  Om Gam Ganapataye Namah (repetir 8 veces) / Ganpati Bappa Morya, Mangal Murti Morya (x2)
+Letra 2:  Vakratunda Mahakaya, Suryakoti Samaprabha / Nirvighnam Kuru Me Deva, Sarvakaryeshu Sarvada (x4)
+
+--- shiva/ ---
+Letra 1:  Om Namah Shivaya (repetir 8 veces) / Har Har Mahadev (x4)
+Letra 2:  Om Tryambakam Yajamahe, Sugandhim Pushtivardhanam / Urvarukamiva Bandhanan, Mrityor Mukshiya Mamritat (x3)
+
+--- hanuman/ ---
+Letra 1:  Jai Hanuman Gyan Gun Sagar, Jai Kapis Tihun Lok Ujagar / Ram Doot Atulit Bal Dhama, Anjani Putra Pavansut Nama (x3)
+Letra 2:  Om Han Hanumate Namah (repetir 8 veces) / Jai Shri Ram, Jai Bajrangbali (x4)
+
+--- lakshmi/ ---
+Letra 1:  Om Shreem Mahalakshmyai Namah (repetir 8 veces)
+Letra 2:  Om Mahalakshmyai Cha Vidmahe, Vishnupatnyai Cha Dhimahi, Tanno Lakshmih Prachodayat (x4)
+
+--- krishna/ ---
+Letra 1:  Hare Krishna Hare Krishna, Krishna Krishna Hare Hare / Hare Rama Hare Rama, Rama Rama Hare Hare (x4)

@@ -48,35 +48,28 @@ def png_capas(it, tmp):
     p3 = os.path.join(tmp, 's_fin.png'); fin.save(p3)
     return p1, p2, p3
 
+def _frases(it):
+    t = it['sig'].replace('पूरी कथा चैनल पर', '').replace('पूरा वीडियो चैनल पर', '').strip(' —-·')
+    import shorts2_v3 as s2
+    ls = s2.envolver(t, 18)
+    return [ls[i:i + 2] for i in range(0, len(ls), 2)][:4] or [[it['sub']]]
+
 def render(it, tmp, salida):
-    os.makedirs(tmp, exist_ok=True)
-    clips = clips_verticales()
-    if not clips:
-        raise RuntimeError("no hay clips verticales en assets/videos_ganesha")
-    orden = clips[:]; random.Random(it['id']).shuffle(orden)
-    piezas = []
-    for k in range(4):   # 4 clips de ~11.5 s
-        out = os.path.join(tmp, f's_clip{k}.mp4')
-        m.sh(['ffmpeg', '-y', '-v', 'error', '-stream_loop', '-1', '-i', orden[k % len(orden)], '-t', '11.5', '-an', '-vf',
-              f'scale={SW}:{SH}:force_original_aspect_ratio=increase,crop={SW}:{SH},fps=25,eq=saturation=1.12,fade=t=in:st=0:d=0.4,fade=t=out:st=11.1:d=0.4',
-              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', out])
-        piezas.append(out)
-    lst = os.path.join(tmp, 's_lista.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in piezas))
-    fondo = os.path.join(tmp, 's_fondo.mp4')
-    m.sh(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-t', f'{DUR}', '-c', 'copy', fondo])
-    pistas = sorted(glob.glob(os.path.join(BASE, it['musica'])))
-    if not pistas:
-        raise RuntimeError(f"no hay musica en {it['musica']}")
-    pista = pistas[int(it.get('pista', 0)) % len(pistas)]
-    p1, p2, p3 = png_capas(it, tmp)
-    fc = (f"[0:v]format=rgba[v0];[v0][2:v]overlay=0:0[v1];[v1][3:v]overlay=0:0:enable='between(t,1.5,{DUR - 5:.1f})'[v2];"
-          f"[v2][4:v]overlay=0:0:enable='gte(t,{DUR - 5:.1f})',format=yuv420p[vo];"
-          f"[1:a]afade=t=in:d=1,afade=t=out:st={DUR - 3:.1f}:d=3,loudnorm=I=-14:TP=-1.5:LRA=11[ao]")
-    m.sh(['ffmpeg', '-y', '-v', 'error', '-i', fondo, '-stream_loop', '-1', '-ss', str(it.get('inicio', 0)), '-t', f'{DUR}', '-i', pista,
-          '-loop', '1', '-i', p1, '-loop', '1', '-i', p2, '-loop', '1', '-i', p3, '-filter_complex', fc, '-map', '[vo]', '-map', '[ao]',
-          '-t', f'{DUR}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '25', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
-          '-movflags', '+faststart', salida])
-    return salida
+    """Desde el 26-dic-2026 usa el motor dinamico de la serie 2 (cortes al ritmo, petalos, textos con salto, darshan)."""
+    import shorts2_v3 as s2
+    lineas = [l for l in it['deva'].split('\n') if l.strip()]
+    largo = it.get('video_largo') or ''
+    base = {'id': it['id'], 'publicar': it['publicar'], 'deidad': 'ganesha', 'paleta': 'ganesha', 'cabecera': it['cabecera']}
+    g = os.path.join(BASE, 'contenido', largo, 'guion.json') if largo else ''
+    es_katha = bool(g) and os.path.exists(g) and json.load(open(g, encoding='utf-8-sig')).get('formato') == 'katha'
+    if es_katha:
+        x = dict(base, formato='katha_rapida', gancho=lineas, gancho_sub=it['cabecera'],
+                 frases=_frases(it))
+    else:
+        x = dict(base, formato='deidad', lineas=lineas, sig=s2.envolver(it['sig'], 44)[:2], cierre=it.get('final', 'SpiritualWave'),
+                 cierre_sub='गणपति बप्पा मोरया', tam=84)
+    if it.get('estilo'): x['estilo'] = it['estilo']
+    return s2.render(x, tmp, salida)
 
 def video_largo(ref):
     if not ref:

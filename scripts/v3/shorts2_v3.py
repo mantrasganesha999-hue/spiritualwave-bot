@@ -6,7 +6,7 @@ assets/deidades/<deidad>/ si existen; si no, fondo de diseno propio (degradado +
 import os, json, glob, random
 from datetime import datetime, timezone, timedelta
 from PIL import Image, ImageDraw, ImageFilter
-import montaje as m, portadas_v3 as pv
+import montaje as m, portadas_v3 as pv, dinamico_v3 as dy
 
 BASE = m.BASE
 CARP = os.path.join(BASE, 'contenido', '_shorts2')
@@ -171,28 +171,94 @@ def f_cuenta(it, tmp, D):
     a, _ = bloque([it['fecha']], 1290, subs=it.get('sig', []), s=78); L.append((guardar(tmp, a, 'f'), 2.5, D))
     return L
 
-FORMATOS = {'deidad': f_deidad, 'sabiduria': f_sabiduria, 'quiz': f_quiz, 'jaap': f_jaap, 'lista': f_lista, 'cuenta': f_cuenta}
+def envolver(t, maxc=26):
+    pal, lin, out = t.split(), '', []
+    for w in pal:
+        if len(lin) + len(w) + 1 > maxc and lin: out.append(lin); lin = w
+        else: lin = (lin + ' ' + w).strip()
+    return out + ([lin] if lin else [])
+
+def grande(lineas, y, s=150, col=GOLD, sub=None, caja=True):
+    a = lay(); d = ImageDraw.Draw(a)
+    alto = len(lineas) * int(s * 1.15) + (75 if sub else 0) + 60
+    if caja: card(d, [60, y - alto // 2, SW - 60, y + alto // 2], fill=(15, 4, 0, 178))
+    yy = y - alto // 2 + 30 + int(s * 0.6)
+    for l in lineas:
+        d.text((SW // 2, yy), l, font=fit(l, 'baloo8.ttf', SW - 170, s), fill=col, anchor='mm', stroke_width=7, stroke_fill=(40, 10, 0)); yy += int(s * 1.15)
+    if sub: d.text((SW // 2, yy - 10), sub, font=fit(sub, 'hind7.ttf', SW - 170, 56), fill=WHITE, anchor='mm', stroke_width=3, stroke_fill=(30, 8, 0))
+    return a
+
+GANCHOS_GANESHA = [['सुबह-सुबह', 'बप्पा का मंत्र'], ['गणपति बप्पा', 'मोरया!'], ['रोज़ सुनें', 'बप्पा का मंत्र'], ['हर शुभ काम से पहले', 'यह मंत्र']]
+GANCHOS = {'ganesha': ['सुबह-सुबह', 'बप्पा का मंत्र'], 'shiva': ['महादेव का', 'शक्तिशाली मंत्र'], 'hanuman': ['मंगलवार को', 'हनुमान जी का पाठ'],
+           'lakshmi': ['शुक्रवार को', 'माँ लक्ष्मी का मंत्र'], 'estudiante': ['पढ़ाई से पहले', 'यह श्लोक'], 'krishna': ['गीता का', 'अनमोल ज्ञान']}
+
+def f_mantra_ritmo(it, tmp, D):  # gancho grande + mantra que salta al ritmo + pie + cierre
+    golpes = it.get('_golpes') or [0.5 * k for k in range(1, 80)]
+    gancho = it.get('gancho') or (random.Random(it['id']).choice(GANCHOS_GANESHA) if it['deidad'] == 'ganesha' else GANCHOS.get(it['deidad'], GANCHOS_GANESHA[0]))
+    L = [(guardar(tmp, grande(gancho, 760, 140, sub=it.get('cabecera')), 'hk'), 0, 2.6)]
+    lineas = it.get('lineas') or [it.get('mantra', '')]
+    palabras = lineas[0].split() if len(lineas) == 1 and len(lineas[0].split()) <= 5 else lineas
+    marcas = [b for i, b in enumerate(golpes) if i % 4 == 0 and 2.6 <= b < D - 2.5]
+    for k, (a, b) in enumerate(zip(marcas, marcas[1:] + [D - 2.5])):
+        w = palabras[k % len(palabras)]; corta = len(w) <= 10
+        L.append((guardar(tmp, grande([w], 1000, 230 if corta else 110, col=GOLD if k % 2 == 0 else WHITE, caja=not corta), f'w{k}'), round(a, 2), round(b, 2)))
+    if it.get('sig'):
+        L.append((guardar(tmp, grande([it['sig'][0]], 1660, 54, col=CREAM), 'pie'), 2.6, D - 2.5, False))
+    L.append((guardar(tmp, grande([it.get('cierre', CIERRE)], 960, 96, sub=it.get('cierre_sub', 'जय श्री गणेश' if it['deidad'] == 'ganesha' else None)), 'fin'), D - 2.5, D))
+    return L
+
+def f_darshan(it, tmp, D):  # borroso + 3-2-1 + destello y campana (en el fondo) + mantra + cierre
+    L = [(guardar(tmp, grande(['आज के दर्शन'], 700, 140, sub=it.get('cabecera')), 'dt'), 0, 3.0)]
+    for i, n in enumerate('321'):
+        L.append((guardar(tmp, grande([n], 1150, 300, col=WHITE, caja=False), f'dc{i}'), float(i), i + 1.0))
+    lineas = it.get('lineas') or [it.get('mantra', '')]
+    a, fin = bloque(lineas, 1180 if len(lineas) <= 2 else 980, s=it.get('tam', 84)); L.append((guardar(tmp, a, 'dm'), 4.5, D - 2.5))
+    if it.get('sig'):
+        b, _ = bloque([], fin + 25, subs=it['sig'], fill=(120, 10, 20, 215)); L.append((guardar(tmp, b, 'ds'), 7.0, D - 2.5))
+    L.append((guardar(tmp, grande([it.get('cierre', 'परिवार को भी दर्शन कराएँ')], 900, 96, sub='शेयर करें'), 'df'), D - 2.5, D))
+    return L
+
+def f_katha_rapida(it, tmp, D):  # pregunta gancho + frases cortas que saltan + cierre al video completo
+    frases = it['frases']; L = [(guardar(tmp, grande(it['gancho'], 820, 135, sub=it.get('gancho_sub')), 'k0'), 0, 3.0)]
+    paso = (D - 6.0) / max(1, len(frases)); t = 3.0
+    for k, l in enumerate(frases):
+        L.append((guardar(tmp, grande(l, 1180, 112, col=GOLD if k % 2 == 0 else WHITE), f'k{k + 1}'), round(t, 2), round(t + paso, 2))); t += paso
+    L.append((guardar(tmp, grande(it.get('fin', ['पूरी कथा', 'चैनल पर']), 900, 130, sub=it.get('fin_sub', 'आगे क्या हुआ? देखें पूरा वीडियो')), 'kf'), D - 3.0, D))
+    return L
+
+FORMATOS = {'deidad': f_deidad, 'sabiduria': f_sabiduria, 'quiz': f_quiz, 'jaap': f_jaap, 'lista': f_lista, 'cuenta': f_cuenta,
+            'mantra_ritmo': f_mantra_ritmo, 'darshan': f_darshan, 'katha_rapida': f_katha_rapida}
+
+ROTACION = ['mantra_ritmo', 'darshan', 'deidad']
+
+def estilo(it):
+    if it.get('estilo'): return it['estilo']
+    if it['formato'] == 'deidad':
+        from datetime import date as _d
+        return ROTACION[_d.fromisoformat(it['publicar'][:10]).toordinal() % 3]
+    return it['formato']
 
 def render(it, tmp, salida):
+    """Motor dinamico: fondo cortado al ritmo + petalos + textos con salto. Mismo texto de siempre, otra energia."""
     os.makedirs(tmp, exist_ok=True)
-    D = float(it.get('duracion', 30)); capas = FORMATOS[it['formato']](it, tmp, D)
-    bg = fondo(it, tmp, D)
-    pistas = sorted(glob.glob(os.path.join(BASE, 'assets', 'music_fondo', '*.mp3')))
-    pista = pistas[int(it.get('pista', 0)) % len(pistas)]
-    args = ['ffmpeg', '-y', '-v', 'error', '-i', bg, '-stream_loop', '-1', '-ss', str(it.get('inicio', 20)), '-t', f'{D}', '-i', pista]
-    for p, a, b in capas: args += ['-i', p]
-    fc = '[0:v]format=rgba[v0];'; last = 'v0'
-    for k, (p, a, b) in enumerate(capas):
-        fc += f"[{last}][{k + 2}:v]overlay=0:0:enable='between(t,{a},{b})'[v{k + 1}];"; last = f'v{k + 1}'
-    if it['formato'] == 'jaap':
-        fnt = os.path.join(BASE, 'assets', 'fonts', 'teko7_latin.ttf').replace(':', r'\:')
+    it = dict(it); fmt = estilo(it); it['formato'] = fmt
+    D = float(it.get('duracion', 22 if fmt == 'katha_rapida' else (36 if fmt == 'jaap' else 28)))
+    texto = ' '.join(it.get('lineas', []) + [it.get('mantra', '')])
+    pista, ini, golpes = dy.pista_para(texto, it.get('deidad', 'ganesha'), it['id'], tranquila=fmt in ('darshan', 'jaap', 'sabiduria'))
+    it['_golpes'] = golpes
+    capas = FORMATOS[fmt](it, tmp, D)
+    diseno = fondo_diseno(it.get('paleta', 'ganesha'), os.path.join(tmp, 'diseno.png'), it['id'], 0.82 if fmt == 'sabiduria' else 0.34)
+    bg = dy.fondo(it.get('deidad', 'ganesha'), it['id'], D, golpes, os.path.join(tmp, 'f'), imagen_diseno=diseno,
+                  darshan=fmt == 'darshan', cada=4 if fmt in ('sabiduria', 'jaap', 'quiz') else 3)
+    extra = None
+    if fmt == 'jaap':
+        capas = [(c[0], c[1], c[2], False) for c in capas]   # el anillo del contador no salta
+        fnt = os.path.join(BASE, 'assets', 'fonts', 'teko7_latin.ttf').replace('\\', '/').replace(':', r'\:')
         paso = (D - 1.0) / 108
-        fc += (f"[{last}]drawtext=fontfile='{fnt}':text='%{{eif\\:min(108\\,max(1\\,floor((t-0.5)/{paso:.4f})+1))\\:d}}':"
-               f"fontsize=200:fontcolor=white:x=(w-text_w)/2:y=940-text_h/2-40[vd];"); last = 'vd'
-    fc += f"[{last}]format=yuv420p[vo];[1:a]afade=t=in:d=1,afade=t=out:st={D - 2:.1f}:d=2,loudnorm=I=-14:TP=-1.5:LRA=11[ao]"
-    m.sh(args + ['-filter_complex', fc, '-map', '[vo]', '-map', '[ao]', '-t', f'{D}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
-                 '-r', '25', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', salida])
-    return salida
+        extra = (f"drawtext=fontfile='{fnt}':text='%{{eif\\:min(108\\,max(1\\,floor((t-0.5)/{paso:.4f})+1))\\:d}}':"
+                 f"fontsize=200:fontcolor=white:x=(w-text_w)/2:y=940-text_h/2-40")
+    return dy.componer(bg, pista, ini, D, capas, salida, tmp, petalos=0 if fmt in ('sabiduria', 'quiz', 'jaap') else 14,
+                       campanas=(3.0, 9.5) if fmt == 'darshan' else (), semilla=it['id'], extra=extra)
 
 def video_largo(ref):
     if not ref: return None
